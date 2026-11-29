@@ -32,8 +32,10 @@ def asset(path,name):
  return {'url':'audio/'+target.name,'sourcePath':path,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'duration':len(v)/rate,'waveform':peaks}
 for i,(source,segment,title,family,desc,alphas) in enumerate(specs):
  h=g.loc[g.source_id.eq(source)&g.segment.eq(segment)&g.n.ge(2)].copy();clips=[]
+ assert h.refpath.nunique()==1, 'These edits do not share one exact original playback file.'
  for k,alpha in enumerate(alphas):
   row=h.loc[(h.alpha-alpha).abs().idxmin()];assert abs(row.alpha-alpha)<.015
+  assert float(row.alpha)*float(row['mean'])>0, 'Review this example: the updated ratings no longer support the intended direction.'
   clips.append(dict(alpha=float(row.alpha),meanShift=float(row['mean']),n=int(row.n),sd=float(row.sd),**asset(row.path,f'case-{i}-edit-{k}')))
  clips.sort(key=lambda v:v['alpha']);original={'alpha':None,**asset(h.refpath.iloc[0],f'case-{i}-original')}
  manifest['cases'].append(dict(id=source,title=title,family=family,description=desc,segment=segment,clips=[v for v in clips if v['alpha']<0]+[original]+[v for v in clips if v['alpha']>0]))

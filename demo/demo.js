@@ -48,7 +48,7 @@ function selectClip(index, continuePlaying = false) {
   $('selected-label').textContent = clip.alpha === null ? 'Original recording' : 'Edited recording · α ' + alpha(clip.alpha);
   document.querySelectorAll('.clip-button').forEach((button, i) => button.setAttribute('aria-pressed', String(i === activeClip)));
   $('compare').disabled = clip.alpha === null && !Number.isInteger(lastEdit);
-  $('compare').textContent = clip.alpha === null ? 'Return to edit' : 'Compare original';
+  $('compare').textContent = clip.alpha === null ? (Number.isInteger(lastEdit) ? 'Return to edit' : 'Original reference') : 'Compare original';
   $('play-time').textContent = '0:00 / ' + time(clip.duration);
   $('seek').max = clip.duration; $('seek').value = 0; drawWave(clip);
   $('rating-dot').hidden = clip.alpha === null;
@@ -77,7 +77,7 @@ function selectCase(index) {
   }));
   // Each discrete stop is explicitly labelled with its actual coefficient.
   const firstEdit = item.clips.findIndex(c => c.alpha > 0);
-  lastEdit = firstEdit;
+  lastEdit = null;
   selectClip(originalIndex());
   $('naturalness-caption').textContent = `${item.title} · α ${alpha(item.clips[firstEdit].alpha)}`;
   resetTaskRatings();
