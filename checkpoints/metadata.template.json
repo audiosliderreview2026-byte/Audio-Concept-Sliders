@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "is_template": true,
+  "name": "REPLACE_WITH_MODEL_NAME",
+  "checkpoint_file": null,
+  "release_url": null,
+  "sha256": null,
+  "backbone": {"identifier": null, "revision": null},
+  "adapter": {"format": null, "rank": null, "alpha": null, "target_modules": null},
+  "concept": {"negative": null, "neutral": null, "positive": null, "alpha_sign_convention": null},
+  "training": {"dataset_release": null, "configuration": null, "seed": null, "regime": null, "epoch": null, "steps": null, "includes_optimizer": null},
+  "inference": {"diffusion_steps": null, "scheduler": null, "cfg_scale": null, "inversion": null, "sample_rate": null, "duration_seconds": null},
+  "reproducibility": {"code_commit": null, "environment": null, "tested_command": null, "study_stimulus_provenance": null},
+  "license": null,
+  "limitations": []
+}

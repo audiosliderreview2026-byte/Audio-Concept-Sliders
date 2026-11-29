@@ -10,6 +10,7 @@ Training, evaluation and listening-study code for continuous semantic audio edit
 
 | Folder | Contents |
 |---|---|
+| [checkpoints](checkpoints/README.md) | Released adapter catalog, checksums, usage and model-card templates |
 | [training](training/README.md) | Slider model, paired/unpaired training, inference, dataset preparation and cluster launch examples |
 | [evaluation/subjective](evaluation/subjective/README.md) | Three listening-study notebooks, trial construction and reviewed intensity/cadence measurements |
 | [evaluation/objective](evaluation/objective/README.md) | GMM plausibility, CLAP emotion/preservation, objective tables and the combined objective notebook |
@@ -60,3 +61,19 @@ python scripts/fetch_assets.py --group training_audio
 ```
 
 See [data provenance and privacy](docs/DATA_HANDLING.md), [reproducibility limits](docs/REPRODUCIBILITY.md), and [third-party notices](THIRD_PARTY_NOTICES.md). The research snapshot retains actual playback-version distinctions; old and rebuilt Turchet grids must not be silently pooled as identical stimuli.
+
+## Conda environments
+
+Run these commands from the repository root:
+
+```bash
+# Model training / rendering (legacy AudioLDM frontend)
+conda env create -f environment.yml
+conda activate audio-concept-sliders
+
+# Analysis notebooks and the Flask listening app, in a separate environment
+conda env create -f environment-analysis.yml
+conda activate audio-concept-sliders-analysis
+```
+
+The recipes deliberately separate incompatible frontend and analysis dependency constraints. They are installation recipes, not exact historical lockfiles. See [training setup](training/README.md) and [checkpoints](checkpoints/README.md) for model compatibility and unverified provenance.

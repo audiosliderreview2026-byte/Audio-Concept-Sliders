@@ -1,0 +1,11 @@
+# Create from the repository root: conda env create -f environment.yml
+# Based on training/archive/previous_public_release/environment.yml.
+name: audio-concept-sliders
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - ffmpeg
+  - pip:
+      - -r requirements-training.txt

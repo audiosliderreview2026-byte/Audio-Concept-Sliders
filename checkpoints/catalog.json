@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "release_url": "https://github.com/audiosliderreview2026-byte/Audio-Concept-Sliders/releases/tag/research-snapshot-2026-11-29",
+  "download_command": "python scripts/fetch_assets.py --group checkpoints",
+  "note": "Historical adapters. Filename-derived settings are not a complete training record; unknown provenance is explicitly null.",
+  "models": [
+    {
+      "file": "models/lora_emotion_45.pt",
+      "bytes": 6148329,
+      "sha256": "b6b987c3c99a119d4fbb889ab7bdbfc419562273bfcf2767d03de137fdf07cfb",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_emotion_epoch41.pt",
+      "bytes": 6148329,
+      "sha256": "a0593e0586baca4b06279a0081a6806956b554fc41c342da3691e6e94af134d7",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_epoch_008_noprompt_reco.pt",
+      "bytes": 6148329,
+      "sha256": "ee7b06794a88f81eab37c818cf75ea25a08ea65653700de890450f0461d105cc",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_epoch_010_acoustic.pt",
+      "bytes": 6148329,
+      "sha256": "02456252b2935b023dca76d34fdc70aec1943e723ae18fe256d8129b176e6885",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_epoch_016_reconstruction.pt",
+      "bytes": 6148329,
+      "sha256": "69dab9c89a31e0314af5c256be77064927be83047f17e4ec645a9ce8fb9e47ea",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_epoch_040_025.pt",
+      "bytes": 6148329,
+      "sha256": "e1c8e891f97f27c0d8c87e06bc8a3aa86958ff1a1406584dad0bb9956d79cb64",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_epoch_185_rank8_200steps.pt",
+      "bytes": 12021993,
+      "sha256": "2d212e54b197e37d40c3dc36c66da58eac58e321a32fc01312f48c53871858ea",
+      "rank_from_filename": 8,
+      "diffusion_steps_from_filename": 200,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_epoch_200_acoustic.pt",
+      "bytes": 6148329,
+      "sha256": "d7e9d47a3ad1ea2b5118d75bb39727f17c93c8476ca35fce0219460c9f065a16",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_epoch_200_unpaired.pt",
+      "bytes": 6148329,
+      "sha256": "fd4a3a99b74e7fb30004f0106b077ce85106db19d44ff764b75c23a286fed6ef",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_epoch_226_contrast.pt",
+      "bytes": 6148329,
+      "sha256": "264254f24cd75afa7bf803afd3dade9055ddb10da5c1147c05a0c377a3139ee4",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_promptfree.pt",
+      "bytes": 6148329,
+      "sha256": "7e4dc5724120cda8a8996a736c815fd05eaf7989f0c77f725cc7452268fdbc5b",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_promptfree_145.pt",
+      "bytes": 6148329,
+      "sha256": "1487074c983c59c8c9dd7a05e7f920c022d1eca492e56e7cdae78bcd59823096",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/lora_surface.pt",
+      "bytes": 6148329,
+      "sha256": "e66f77371e4509d01da10a1fa14befba68300e03b76e9fbb990f5fb7a005fae5",
+      "rank_from_filename": null,
+      "diffusion_steps_from_filename": null,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/previous_release/lora_emotion_50steps_rank4.pt",
+      "bytes": 6148329,
+      "sha256": "09bb705b450c7aa01771d71fd323dfb0bd590d4b7a6da93a04bd4021864bcf1b",
+      "rank_from_filename": 4,
+      "diffusion_steps_from_filename": 50,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/previous_release/lora_emotion_200steps_rank8.pt",
+      "bytes": 12021993,
+      "sha256": "87fb3177531d2f0bdfbc41d84dd04269f8e06ce1932924f1d6dcf3731c87ff1d",
+      "rank_from_filename": 8,
+      "diffusion_steps_from_filename": 200,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    },
+    {
+      "file": "models/previous_release/lora_instrument_50steps_rank4.pt",
+      "bytes": 6148329,
+      "sha256": "fb7e9447ee7e08683c0b103860bc15fe9fc9f359b0af5135d1dfcaf0344d33a7",
+      "rank_from_filename": 4,
+      "diffusion_steps_from_filename": 50,
+      "backbone_revision": null,
+      "study_stimulus_provenance": null,
+      "model_card": null
+    }
+  ]
+}
