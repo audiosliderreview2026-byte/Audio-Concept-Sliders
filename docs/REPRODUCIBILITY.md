@@ -13,4 +13,4 @@ This repository packages the research state on 29 November 2026. It preserves ex
 - Archived notebooks/scripts document earlier experiments and are not all supported launchers. `docs/file_migration.json` maps the original source names to this layout.
 - Python dependency ranges and the training pins are environment recipes, not a bit-for-bit lockfile. GPU training, backbone downloads and complete objective metric recomputation require substantial additional compute and were not rerun for packaging.
 
-The previous GitHub contents are retained locally before replacement. The earlier implementation's Python sources and environment recipe are preserved in `training/archive/previous_public_release/`; the public demo directory is intentionally empty.
+The previous GitHub contents are retained locally before replacement. The earlier implementation's Python sources and environment recipe are preserved in `training/archive/previous_public_release/`; the public listening showcase is in `demo/`, with explicit selection criteria and a reproducible builder.

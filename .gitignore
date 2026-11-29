@@ -41,3 +41,6 @@ data/generated_prompt_audio/
 models/
 outputs/
 evaluation/figures/output/
+
+# Curated public website audio (exact study playback files).
+!demo/audio/*.wav

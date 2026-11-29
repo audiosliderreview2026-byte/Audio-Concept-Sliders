@@ -1,5 +1,7 @@
 # Audio Concept Sliders
 
+**[Listen to the interactive demo](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/)** — compare originals and emotional edits, and explore the listening-study tasks.
+
 Training, evaluation and listening-study code for continuous semantic audio editing with AudioLDM2 LoRA concept sliders. The main application is calm–angry footstep editing.
 
 ## Navigate the project
@@ -14,7 +16,7 @@ Training, evaluation and listening-study code for continuous semantic audio edit
 | [figures](figures) | Current PDF figure snapshot |
 | [app](app/README.md) | Flask listening-study app, all three phases, calibration, practice, checks and database utilities |
 | [data](data/README.md) | De-identified response snapshot and downloadable audio manifests |
-| `demo/` | Reserved empty directory for a future public demo |
+| [demo](demo/README.md) | Interactive listening website, curated examples, selection notes and exact playback audio |
 | [docs](docs) | Data handling, reproducibility notes and original-to-new file map |
 
 Start with **[local listening-app setup](app/README.md)** or **[analysis setup](evaluation/subjective/README.md)**. Each experiment has a dedicated environment; GPU libraries are unnecessary for running the listening app.
