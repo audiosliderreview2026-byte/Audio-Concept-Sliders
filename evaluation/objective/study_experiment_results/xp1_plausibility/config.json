@@ -1,0 +1,21 @@
+{
+  "dataset_root": "/lustre/fswork/projects/rech/xxf/uxm85xa/AudioLDM2/audioldm2_slider_project/final_edits",
+  "originals_root": "/lustre/fswork/projects/rech/xxf/uxm85xa/AudioLDM2/audioldm2_slider_project/final_edits/originals",
+  "pca_path": "/lustre/fswork/projects/rech/xxf/uxm85xa/AudioLDM2/audioldm2_slider_project/evaluations/eval_gmm_clap_audiocaps_full/models/clap_pca_gmm_pca183_gmm32_full_reg1e-05_pca.pkl",
+  "gmm_path": "/lustre/fswork/projects/rech/xxf/uxm85xa/AudioLDM2/audioldm2_slider_project/evaluations/eval_gmm_clap_audiocaps_full/models/clap_pca_gmm_pca183_gmm32_full_reg1e-05_gmm.pkl",
+  "clap_model_path": "/lustre/fswork/projects/rech/xxf/uxm85xa/models/clap-htsat-unfused",
+  "clap_local_files_only": true,
+  "output_dir": "/lustre/fswork/projects/rech/xxf/uxm85xa/AudioLDM2/audioldm2_slider_project/evaluations/eval_gmm_scores_rms_matched_10s",
+  "output_csv_name": "gmm_scores_experiment_format.csv",
+  "extensions": [
+    ".wav",
+    ".flac",
+    ".mp3"
+  ],
+  "clap_batch_size": 16,
+  "device": "cpu",
+  "max_files": null,
+  "overwrite_scores": true,
+  "positive_prompt_label": "prompt_angry",
+  "negative_prompt_label": "prompt_calm"
+}

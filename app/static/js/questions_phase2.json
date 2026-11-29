@@ -1,0 +1,14 @@
+[
+  {
+    "key": "Emotion_A",
+    "text": "How did sound A feel compared to sound B?",
+    "left": "Calm, relaxed, quiet",
+    "right": "Angry, aggressive, violent"
+  },
+  {
+    "key": "Emotion_B",
+    "text": "How did sound A feel compared to sound B?",
+    "left": "Calm, relaxed, quiet",
+    "right": "Angry, aggressive, violent"
+  }
+]

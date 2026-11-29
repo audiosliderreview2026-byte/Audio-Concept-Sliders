@@ -1,0 +1,38 @@
+[
+  {
+    "group": "app_audio",
+    "files": 12060,
+    "download_bytes": 1528196404,
+    "unpacked_bytes": 2889287378
+  },
+  {
+    "group": "study_audio_10s",
+    "files": 5366,
+    "download_bytes": 1337246006,
+    "unpacked_bytes": 2194014148
+  },
+  {
+    "group": "training_audio",
+    "files": 5020,
+    "download_bytes": 869199235,
+    "unpacked_bytes": 1791358960
+  },
+  {
+    "group": "generated_prompt_audio",
+    "files": 3360,
+    "download_bytes": 920450300,
+    "unpacked_bytes": 1075347840
+  },
+  {
+    "group": "checkpoints",
+    "files": 16,
+    "download_bytes": 99088934,
+    "unpacked_bytes": 110120592
+  },
+  {
+    "group": "comparison_cache",
+    "files": 5,
+    "download_bytes": 239643570,
+    "unpacked_bytes": 285913240
+  }
+]

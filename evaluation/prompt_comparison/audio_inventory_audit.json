@@ -1,0 +1,28 @@
+[
+  {
+    "method": "Edited",
+    "files": 4720,
+    "duration_min": 10.0,
+    "duration_max": 10.0,
+    "sample_rates": [
+      16000
+    ],
+    "channels": [
+      1
+    ],
+    "unique_source_or_seed": 236
+  },
+  {
+    "method": "Generated",
+    "files": 3200,
+    "duration_min": 10.0,
+    "duration_max": 10.0,
+    "sample_rates": [
+      16000
+    ],
+    "channels": [
+      1
+    ],
+    "unique_source_or_seed": 160
+  }
+]

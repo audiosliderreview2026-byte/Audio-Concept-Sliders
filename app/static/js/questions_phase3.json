@@ -1,0 +1,23 @@
+[
+  {
+    "key": "ground_type",
+    "text": "Did it sound like the person was walking over the same type of ground in both sounds (for example, concrete vs gravel vs leaves)?",
+    "left": "Not at all",
+    "middle": "Not sure",
+    "right": "Yes, completely"
+  },
+  {
+    "key": "walker_identity",
+    "text": "Did it sound like the same person was walking in both sounds? It’s fine if they sound angrier or calmer, as long as it could plausibly be the same person walking.",
+    "left": "Not at all",
+    "middle": "Not sure",
+    "right": "Yes, completely"
+  },
+  {
+    "key": "environment",
+    "text": "Were the backgrounds the same in both sounds?",
+    "left": "Not at all",
+    "middle": "Not sure",
+    "right": "Yes, completely"
+  }
+]

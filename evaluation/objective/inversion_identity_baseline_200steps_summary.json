@@ -1,0 +1,10 @@
+{
+  "n_total": 10,
+  "n_ok": 10,
+  "steps": 200,
+  "mean_cosine_similarity_spec": 0.9976417565846457,
+  "median_cosine_similarity_spec": 0.997824986333682,
+  "q25_cosine_similarity_spec": 0.9971355455514486,
+  "q75_cosine_similarity_spec": 0.9982742208275849,
+  "mean_runtime_sec": 222.72051491737366
+}

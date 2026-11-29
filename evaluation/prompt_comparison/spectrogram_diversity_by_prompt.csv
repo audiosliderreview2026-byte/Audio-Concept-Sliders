@@ -1,0 +1,121 @@
+method,pole,adjective,metric,n,rms_pair_distance_db
+Edited,angry,aggressive,Time-frequency spectrogram,236,20.511836216201885
+Edited,angry,aggressive,Time-averaged spectrum,236,14.558326752459402
+Edited,angry,aggressive,Spectrogram floor sensitivity (-60 dB),236,11.03642533726094
+Edited,angry,angry,Time-frequency spectrogram,236,22.928847991126343
+Edited,angry,angry,Time-averaged spectrum,236,15.153595407224909
+Edited,angry,angry,Spectrogram floor sensitivity (-60 dB),236,11.149454911583517
+Edited,angry,crazed,Time-frequency spectrogram,236,25.465507020591552
+Edited,angry,crazed,Time-averaged spectrum,236,15.82545195103788
+Edited,angry,crazed,Spectrogram floor sensitivity (-60 dB),236,11.740145449437309
+Edited,angry,explosive,Time-frequency spectrogram,236,25.485838938103914
+Edited,angry,explosive,Time-averaged spectrum,236,16.70513064502533
+Edited,angry,explosive,Spectrogram floor sensitivity (-60 dB),236,11.492301535291743
+Edited,angry,ferocious,Time-frequency spectrogram,236,25.83858402507906
+Edited,angry,ferocious,Time-averaged spectrum,236,20.109452813224806
+Edited,angry,ferocious,Spectrogram floor sensitivity (-60 dB),236,8.969215877653527
+Edited,angry,maniacal,Time-frequency spectrogram,236,27.170338917318706
+Edited,angry,maniacal,Time-averaged spectrum,236,15.305842069508323
+Edited,angry,maniacal,Spectrogram floor sensitivity (-60 dB),236,11.261858187122035
+Edited,angry,panicky,Time-frequency spectrogram,236,29.319093090076674
+Edited,angry,panicky,Time-averaged spectrum,236,16.239819582744737
+Edited,angry,panicky,Spectrogram floor sensitivity (-60 dB),236,11.320904579906495
+Edited,angry,rushed,Time-frequency spectrogram,236,24.093874833893555
+Edited,angry,rushed,Time-averaged spectrum,236,16.766742544286124
+Edited,angry,rushed,Spectrogram floor sensitivity (-60 dB),236,11.002970961769483
+Edited,angry,shrill,Time-frequency spectrogram,236,17.11050222055086
+Edited,angry,shrill,Time-averaged spectrum,236,13.27574831869503
+Edited,angry,shrill,Spectrogram floor sensitivity (-60 dB),236,10.423360408149676
+Edited,angry,violent,Time-frequency spectrogram,236,22.946307390738987
+Edited,angry,violent,Time-averaged spectrum,236,14.800196061530205
+Edited,angry,violent,Spectrogram floor sensitivity (-60 dB),236,11.543388575925608
+Edited,calm,calm,Time-frequency spectrogram,236,21.196639745038194
+Edited,calm,calm,Time-averaged spectrum,236,15.933495211962347
+Edited,calm,calm,Spectrogram floor sensitivity (-60 dB),236,9.613809181362582
+Edited,calm,easygoing,Time-frequency spectrogram,236,24.58759457452237
+Edited,calm,easygoing,Time-averaged spectrum,236,14.859497166482363
+Edited,calm,easygoing,Spectrogram floor sensitivity (-60 dB),236,8.226021031696796
+Edited,calm,gentle,Time-frequency spectrogram,236,22.18798693044727
+Edited,calm,gentle,Time-averaged spectrum,236,13.565023243964118
+Edited,calm,gentle,Spectrogram floor sensitivity (-60 dB),236,12.388097687984336
+Edited,calm,mellow,Time-frequency spectrogram,236,25.50081126489706
+Edited,calm,mellow,Time-averaged spectrum,236,12.975577905429594
+Edited,calm,mellow,Spectrogram floor sensitivity (-60 dB),236,9.966439206200938
+Edited,calm,pleasant,Time-frequency spectrogram,236,24.588304886016793
+Edited,calm,pleasant,Time-averaged spectrum,236,15.037764542425656
+Edited,calm,pleasant,Spectrogram floor sensitivity (-60 dB),236,11.13218483510716
+Edited,calm,relaxed,Time-frequency spectrogram,236,18.343032264414074
+Edited,calm,relaxed,Time-averaged spectrum,236,15.727718480656499
+Edited,calm,relaxed,Spectrogram floor sensitivity (-60 dB),236,9.036423069074832
+Edited,calm,soft,Time-frequency spectrogram,236,17.871389914879334
+Edited,calm,soft,Time-averaged spectrum,236,14.212294379429217
+Edited,calm,soft,Spectrogram floor sensitivity (-60 dB),236,9.57459570355712
+Edited,calm,soothing,Time-frequency spectrogram,236,21.739113673321413
+Edited,calm,soothing,Time-averaged spectrum,236,15.709352234412348
+Edited,calm,soothing,Spectrogram floor sensitivity (-60 dB),236,10.323007128682018
+Edited,calm,steady,Time-frequency spectrogram,236,19.16497853558805
+Edited,calm,steady,Time-averaged spectrum,236,15.093995921050563
+Edited,calm,steady,Spectrogram floor sensitivity (-60 dB),236,9.476338601091244
+Edited,calm,tranquil,Time-frequency spectrogram,236,19.724408717449037
+Edited,calm,tranquil,Time-averaged spectrum,236,16.10893238711589
+Edited,calm,tranquil,Spectrogram floor sensitivity (-60 dB),236,9.103960731649998
+Generated,angry,aggressive,Time-frequency spectrogram,160,10.786907548466354
+Generated,angry,aggressive,Time-averaged spectrum,160,7.496806606897076
+Generated,angry,aggressive,Spectrogram floor sensitivity (-60 dB),160,9.966423465849735
+Generated,angry,angry,Time-frequency spectrogram,160,12.933116567877448
+Generated,angry,angry,Time-averaged spectrum,160,7.675577245641257
+Generated,angry,angry,Spectrogram floor sensitivity (-60 dB),160,10.99966034094296
+Generated,angry,crazed,Time-frequency spectrogram,160,12.970945951079866
+Generated,angry,crazed,Time-averaged spectrum,160,10.038781490163593
+Generated,angry,crazed,Spectrogram floor sensitivity (-60 dB),160,10.799285616737475
+Generated,angry,explosive,Time-frequency spectrogram,160,9.091726944584394
+Generated,angry,explosive,Time-averaged spectrum,160,6.2247544982505385
+Generated,angry,explosive,Spectrogram floor sensitivity (-60 dB),160,8.402169649284824
+Generated,angry,ferocious,Time-frequency spectrogram,160,12.285850766371118
+Generated,angry,ferocious,Time-averaged spectrum,160,10.030313968523254
+Generated,angry,ferocious,Spectrogram floor sensitivity (-60 dB),160,10.164122677333836
+Generated,angry,maniacal,Time-frequency spectrogram,160,15.743477363265688
+Generated,angry,maniacal,Time-averaged spectrum,160,10.29053220389362
+Generated,angry,maniacal,Spectrogram floor sensitivity (-60 dB),160,12.07372840529785
+Generated,angry,panicky,Time-frequency spectrogram,160,13.266569848618625
+Generated,angry,panicky,Time-averaged spectrum,160,10.625748339192462
+Generated,angry,panicky,Spectrogram floor sensitivity (-60 dB),160,11.217411479005216
+Generated,angry,rushed,Time-frequency spectrogram,160,11.457835954868965
+Generated,angry,rushed,Time-averaged spectrum,160,9.109551083841692
+Generated,angry,rushed,Spectrogram floor sensitivity (-60 dB),160,10.44041193841
+Generated,angry,shrill,Time-frequency spectrogram,160,12.203176125834277
+Generated,angry,shrill,Time-averaged spectrum,160,8.92376970528984
+Generated,angry,shrill,Spectrogram floor sensitivity (-60 dB),160,10.831077392968766
+Generated,angry,violent,Time-frequency spectrogram,160,10.663004765000423
+Generated,angry,violent,Time-averaged spectrum,160,7.102278879651817
+Generated,angry,violent,Spectrogram floor sensitivity (-60 dB),160,9.972143159500972
+Generated,calm,calm,Time-frequency spectrogram,160,9.694957680827088
+Generated,calm,calm,Time-averaged spectrum,160,6.686034960334526
+Generated,calm,calm,Spectrogram floor sensitivity (-60 dB),160,8.803281359816578
+Generated,calm,easygoing,Time-frequency spectrogram,160,10.644215580451053
+Generated,calm,easygoing,Time-averaged spectrum,160,7.911708927403828
+Generated,calm,easygoing,Spectrogram floor sensitivity (-60 dB),160,9.320106072929402
+Generated,calm,gentle,Time-frequency spectrogram,160,10.034421157324216
+Generated,calm,gentle,Time-averaged spectrum,160,6.506275169860206
+Generated,calm,gentle,Spectrogram floor sensitivity (-60 dB),160,9.396964054597698
+Generated,calm,mellow,Time-frequency spectrogram,160,12.03507731324858
+Generated,calm,mellow,Time-averaged spectrum,160,8.867759666456973
+Generated,calm,mellow,Spectrogram floor sensitivity (-60 dB),160,9.411396291206655
+Generated,calm,pleasant,Time-frequency spectrogram,160,14.1400550121565
+Generated,calm,pleasant,Time-averaged spectrum,160,10.800685699548273
+Generated,calm,pleasant,Spectrogram floor sensitivity (-60 dB),160,11.65366651205536
+Generated,calm,relaxed,Time-frequency spectrogram,160,9.501158987554417
+Generated,calm,relaxed,Time-averaged spectrum,160,6.478686526912671
+Generated,calm,relaxed,Spectrogram floor sensitivity (-60 dB),160,8.734661666349243
+Generated,calm,soft,Time-frequency spectrogram,160,9.707681784664718
+Generated,calm,soft,Time-averaged spectrum,160,6.778100127745369
+Generated,calm,soft,Spectrogram floor sensitivity (-60 dB),160,8.847996824758761
+Generated,calm,soothing,Time-frequency spectrogram,160,10.505482877420773
+Generated,calm,soothing,Time-averaged spectrum,160,7.148686424988764
+Generated,calm,soothing,Spectrogram floor sensitivity (-60 dB),160,9.439862821208472
+Generated,calm,steady,Time-frequency spectrogram,160,9.314604924487988
+Generated,calm,steady,Time-averaged spectrum,160,6.595594242223889
+Generated,calm,steady,Spectrogram floor sensitivity (-60 dB),160,8.472574633623141
+Generated,calm,tranquil,Time-frequency spectrogram,160,10.113491538744505
+Generated,calm,tranquil,Time-averaged spectrum,160,7.177431891298482
+Generated,calm,tranquil,Spectrogram floor sensitivity (-60 dB),160,9.18275088426228

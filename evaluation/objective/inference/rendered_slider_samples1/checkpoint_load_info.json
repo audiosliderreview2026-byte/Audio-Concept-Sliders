@@ -1,0 +1,10 @@
+{
+  "num_loaded": 768,
+  "num_missing": 0,
+  "num_wrong_shape": 0,
+  "lora_stats": {
+    "num_lora_modules": 384,
+    "mean_abs_A": 0.01473526270401256,
+    "mean_abs_B": 0.011271571434377847
+  }
+}

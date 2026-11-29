@@ -1,0 +1,10 @@
+{
+  "model": "laion/clap-htsat-unfused",
+  "revision": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+  "sample_rate": 48000,
+  "max_seconds": 10,
+  "mono": "mean of channels",
+  "normalization": "none beyond CLAP preprocessing",
+  "seed": 42,
+  "counts": "{('Edited', 'angry', 'aggressive'): 236, ('Edited', 'angry', 'angry'): 236, ('Edited', 'angry', 'crazed'): 236, ('Edited', 'angry', 'explosive'): 236, ('Edited', 'angry', 'ferocious'): 236, ('Edited', 'angry', 'maniacal'): 236, ('Edited', 'angry', 'panicky'): 236, ('Edited', 'angry', 'rushed'): 236, ('Edited', 'angry', 'shrill'): 236, ('Edited', 'angry', 'violent'): 236, ('Edited', 'calm', 'calm'): 236, ('Edited', 'calm', 'easygoing'): 236, ('Edited', 'calm', 'gentle'): 236, ('Edited', 'calm', 'mellow'): 236, ('Edited', 'calm', 'pleasant'): 236, ('Edited', 'calm', 'relaxed'): 236, ('Edited', 'calm', 'soft'): 236, ('Edited', 'calm', 'soothing'): 236, ('Edited', 'calm', 'steady'): 236, ('Edited', 'calm', 'tranquil'): 236, ('Generated', 'angry', 'aggressive'): 160, ('Generated', 'angry', 'angry'): 160, ('Generated', 'angry', 'crazed'): 160, ('Generated', 'angry', 'explosive'): 160, ('Generated', 'angry', 'ferocious'): 160, ('Generated', 'angry', 'maniacal'): 160, ('Generated', 'angry', 'panicky'): 160, ('Generated', 'angry', 'rushed'): 160, ('Generated', 'angry', 'shrill'): 160, ('Generated', 'angry', 'violent'): 160, ('Generated', 'calm', 'calm'): 160, ('Generated', 'calm', 'easygoing'): 160, ('Generated', 'calm', 'gentle'): 160, ('Generated', 'calm', 'mellow'): 160, ('Generated', 'calm', 'pleasant'): 160, ('Generated', 'calm', 'relaxed'): 160, ('Generated', 'calm', 'soft'): 160, ('Generated', 'calm', 'soothing'): 160, ('Generated', 'calm', 'steady'): 160, ('Generated', 'calm', 'tranquil'): 160}"
+}

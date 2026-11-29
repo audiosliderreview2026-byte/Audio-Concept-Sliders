@@ -1,0 +1,107 @@
+{
+  "integrity_check": "ok",
+  "participant_aliases": 78,
+  "feedback_records": 0,
+  "trial_counts": [
+    {
+      "phase": "phase1",
+      "section": "attention",
+      "trials": 61
+    },
+    {
+      "phase": "phase1",
+      "section": "calibration",
+      "trials": 28
+    },
+    {
+      "phase": "phase1",
+      "section": "consistency",
+      "trials": 10
+    },
+    {
+      "phase": "phase1",
+      "section": "test",
+      "trials": 2837
+    },
+    {
+      "phase": "phase1",
+      "section": "training",
+      "trials": 56
+    },
+    {
+      "phase": "phase2",
+      "section": "attention",
+      "trials": 207
+    },
+    {
+      "phase": "phase2",
+      "section": "calibration",
+      "trials": 88
+    },
+    {
+      "phase": "phase2",
+      "section": "catch",
+      "trials": 1
+    },
+    {
+      "phase": "phase2",
+      "section": "consistency",
+      "trials": 40
+    },
+    {
+      "phase": "phase2",
+      "section": "test",
+      "trials": 7898
+    },
+    {
+      "phase": "phase2",
+      "section": "training",
+      "trials": 132
+    },
+    {
+      "phase": "phase2",
+      "section": "turchet_retest",
+      "trials": 3
+    },
+    {
+      "phase": "phase3",
+      "section": "attention",
+      "trials": 56
+    },
+    {
+      "phase": "phase3",
+      "section": "calibration",
+      "trials": 24
+    },
+    {
+      "phase": "phase3",
+      "section": "consistency",
+      "trials": 10
+    },
+    {
+      "phase": "phase3",
+      "section": "test",
+      "trials": 1972
+    },
+    {
+      "phase": "phase3",
+      "section": "training",
+      "trials": 47
+    }
+  ],
+  "excluded_live_tables": [
+    "study_controls",
+    "trial_permissions",
+    "phase_sessions",
+    "attention_previews",
+    "phase_assignment_overrides"
+  ],
+  "checks": [
+    "No original participant IDs in shared tables or textual source files",
+    "No collected feedback text",
+    "No survey/session credentials",
+    "Non-feedback trial counts identical to source",
+    "All Python sources parse",
+    "Notebook outputs cleared"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dataset_root": "/lustre/fswork/projects/rech/xxf/uxm85xa/AudioLDM2/audioldm2_slider_project/final_edits",
+  "n_discovered": 2418,
+  "n_scored": 2418,
+  "n_failed": 0,
+  "pca_dim": 183,
+  "stimType_counts": {
+    "youtube+residual": 720,
+    "youtube": 720,
+    "plugin": 720,
+    "plugin_turchet_center": 180,
+    "original": 78
+  },
+  "soundType_counts": {
+    "testing": 2418
+  }
+}

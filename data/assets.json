@@ -1,0 +1,88 @@
+{
+  "release": "research-snapshot-2026-11-29",
+  "repository": "audiosliderreview2026-byte/Audio-Concept-Sliders",
+  "groups": {
+    "app_audio": [
+      {
+        "name": "app_audio-01.tar.gz",
+        "bytes": 431088779,
+        "sha256": "02683e3209ebbca6fccf0b85aa314c4bd8be3ac25377b8583c99bdb5f7363e29",
+        "files": 3755,
+        "unpacked_bytes": 1257438157
+      },
+      {
+        "name": "app_audio-02.tar.gz",
+        "bytes": 838812420,
+        "sha256": "d910d444eb748779050ec5c131388fdb9dcfc377d7201f519e70262430cdda0d",
+        "files": 6418,
+        "unpacked_bytes": 1258159813
+      },
+      {
+        "name": "app_audio-03.tar.gz",
+        "bytes": 258295205,
+        "sha256": "55001018f710a427d57fa660b22ff579a1bf337e07c8641dd5462fd5619c8025",
+        "files": 1887,
+        "unpacked_bytes": 373689408
+      }
+    ],
+    "study_audio_10s": [
+      {
+        "name": "study_audio_10s-01.tar.gz",
+        "bytes": 720582426,
+        "sha256": "6ebaff3dc3b980d6e9de638eb4ae3c29e0c478627b8d7804f7213d7bba4927c9",
+        "files": 2637,
+        "unpacked_bytes": 1257897642
+      },
+      {
+        "name": "study_audio_10s-02.tar.gz",
+        "bytes": 616663580,
+        "sha256": "127668dd83493a1a1c0b01b90bc82e0b849242b342f27571a82c9358e3638d74",
+        "files": 2729,
+        "unpacked_bytes": 936116506
+      }
+    ],
+    "training_audio": [
+      {
+        "name": "training_audio-01.tar.gz",
+        "bytes": 545484700,
+        "sha256": "7c8a78327fc248b6c85f054afb2782577881feaa709cffd7dea63a4174d13eae",
+        "files": 3931,
+        "unpacked_bytes": 1258092964
+      },
+      {
+        "name": "training_audio-02.tar.gz",
+        "bytes": 323714535,
+        "sha256": "06f7b9c9e1c80e0e168a1e852e59c9d8e0747bd56d3276c701d40cf567d8c95b",
+        "files": 1089,
+        "unpacked_bytes": 533265996
+      }
+    ],
+    "generated_prompt_audio": [
+      {
+        "name": "generated_prompt_audio-01.tar.gz",
+        "bytes": 920450300,
+        "sha256": "1fc88a6b91f726407bdefcf0b898aef6c0ae0a217f1c23da1ca2e442c58c643d",
+        "files": 3360,
+        "unpacked_bytes": 1075347840
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "checkpoints-01.tar.gz",
+        "bytes": 99088934,
+        "sha256": "b76c7203c85a1494fb04fe4a796078cd02e53387a88b0e3a803486243dd7a4b6",
+        "files": 16,
+        "unpacked_bytes": 110120592
+      }
+    ],
+    "comparison_cache": [
+      {
+        "name": "comparison_cache-01.tar.gz",
+        "bytes": 239643570,
+        "sha256": "4734eb4d971eb53ee535ffad48a38b76eb6034fca7cba67dc85aef644dc14ca7",
+        "files": 5,
+        "unpacked_bytes": 285913240
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+metric,n_adjectives,mean_paired_ratio,median_paired_ratio,mean_paired_difference_db,adjectives_edited_more_diverse
+Spectrogram floor sensitivity (-60 dB),20,1.0600717922683922,1.0564292280467997,0.532560387718407,14
+Time-averaged spectrum,20,1.9532752701483154,1.9895645350774,7.274743998027361,20
+Time-frequency spectrogram,20,2.027536049981599,2.0634152173607196,11.434061622870406,20

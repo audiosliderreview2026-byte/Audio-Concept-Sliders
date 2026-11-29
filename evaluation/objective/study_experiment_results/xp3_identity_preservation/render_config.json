@@ -1,0 +1,20 @@
+{
+  "edits": "/datasets/expes/etienne.bost/slider_evaluation/stimulis/rms_matched_10s_edits_v1",
+  "stimuli_root": "/datasets/expes/etienne.bost/slider_evaluation/stimulis",
+  "model_path": "/datasets/expes/etienne.bost/models/audioldm2",
+  "checkpoints": {
+    "negative": "/datasets/expes/etienne.bost/training_new/experiments/tranquil_maniacal/unpaired_two_sliders/rank16/tranquil_neutral/lora_epoch_076.pt",
+    "positive": "/datasets/expes/etienne.bost/training_new/experiments/tranquil_maniacal/unpaired_two_sliders/rank16/neutral_maniacal/lora_epoch_096.pt"
+  },
+  "rank": 16,
+  "steps": 200,
+  "seconds": 10.0,
+  "cfg_scale": 1.0,
+  "invert_prompt": "footsteps",
+  "edit_prompt": "footsteps",
+  "max_new_tokens": 8,
+  "lora_alpha": 1.0,
+  "seed": 46,
+  "opposite_slider": false,
+  "wav_subtype": "FLOAT"
+}

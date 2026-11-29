@@ -1,0 +1,23 @@
+[
+  {
+    "key": "audibilite_son",
+    "text": "Did you hear footsteps?",
+    "left": "No, I didn’t hear anything at all",
+    "answer2": "I heard something, but there were clearly no footsteps",
+    "answer3": "The sound plausibly includes footsteps"
+  },
+  {
+    "key": "integrite",
+    "text": "Are there audio artefacts, as if something went wrong with the recording? (As could happen with a faulty microphone or corrupted audio file. Background voices, music or other ambient sounds are <u><strong>not</strong></u> audio artefacts.)",
+    "left": "Clearly no audio artefacts",
+    "right": "Clearly noticeable audio artefacts",
+    "middle": "Not sure"
+  },
+  {
+    "key": "plausibilite",
+    "text": "<u><strong>Irrespective of the presence of footsteps</strong></u> and ignoring any audio artifact, did the sound feel natural to you? Like something that you could actually hear in the real world? Or did it feel synthetic/made-up?",
+    "left": "Completely made-up/implausible",
+    "right": "Completely natural",
+    "middle": "Somewhat natural"
+  }
+]

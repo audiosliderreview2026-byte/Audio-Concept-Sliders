@@ -1,0 +1,45 @@
+{
+  "voice": "macOS Samantha (synthetic English speech)",
+  "clips": [
+    {
+      "digit": 0,
+      "file": "6e7f0bb83494fa38cfe1ba02dd1f1635.wav"
+    },
+    {
+      "digit": 1,
+      "file": "5dde0cb7f9e8731b02e7dbb5aa7b6751.wav"
+    },
+    {
+      "digit": 2,
+      "file": "251a71f86bb331bf650c2d8ec3604f64.wav"
+    },
+    {
+      "digit": 3,
+      "file": "85478e1da35b30da631aae53ed4a8f13.wav"
+    },
+    {
+      "digit": 4,
+      "file": "18f6690010bf60099a0bef0bc10890be.wav"
+    },
+    {
+      "digit": 5,
+      "file": "0a8fb409f8c50047dff88486168842b1.wav"
+    },
+    {
+      "digit": 6,
+      "file": "d0fca346481eb3c8b3e17bc06f652be9.wav"
+    },
+    {
+      "digit": 7,
+      "file": "4fb7cffc074311129115280eaa62d61e.wav"
+    },
+    {
+      "digit": 8,
+      "file": "1cfde750992fc6ccb2fc1a329b4238bb.wav"
+    },
+    {
+      "digit": 9,
+      "file": "4e4ec3a9ec1482b9f49baa1e86f8a2c6.wav"
+    }
+  ]
+}

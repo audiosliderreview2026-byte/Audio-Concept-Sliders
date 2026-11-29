@@ -1,0 +1,30 @@
+{
+  "extreme_positive.wav": {
+    "source": "/static/stimulis/segments_5s/test_plugin_edits/fast_dress_glass_chunk_036__edit_26__alpha_p41p685126__first_0-5s.wav",
+    "alpha": 41.685126,
+    "durationSeconds": 5
+  },
+  "extreme_negative.wav": {
+    "source": "/static/stimulis/segments_5s/test_plugin_edits/slow_boots_hay_chunk_039__edit_24__alpha_m32p460260__first_0-5s.wav",
+    "alpha": -32.46026,
+    "durationSeconds": 5
+  },
+  "quiet_alpha_minus8.wav": {
+    "source": "/static/stimulis/segments_5s/test_plugin_edits/slow_heels_concrete_chunk_011__edit_05__alpha_m7p843390__first_0-5s.wav",
+    "alpha": -7.84339,
+    "durationSeconds": 5,
+    "selection": "Lowest nonzero RMS among first excerpts with alpha between -8.5 and -7.5; no gain adjustment."
+  },
+  "calibration_order": [
+    "/static/stimulis/segments_5s/test_plugin_edits/wood__edit_24__alpha_m73p762776__second_5-10s.wav",
+    "/static/stimulis/segments_5s/test_yt_edits/clip_10_10m03s_residual__edit_26__alpha_p41p685126__second_5-10s.wav",
+    "/static/stimulis/calibration/extreme_negative.wav",
+    "/static/stimulis/segments_5s/test_yt_originals_separated/clip_08_7m10s_residual__first_0-5s.wav"
+  ],
+  "calibration_rms_dbfs": [
+    -13.99,
+    -8.19,
+    -10.29,
+    -51.18
+  ]
+}

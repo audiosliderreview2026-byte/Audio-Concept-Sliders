@@ -1,0 +1,11 @@
+{
+  "sr": 16000,
+  "n_fft": 512,
+  "hop": 160,
+  "n_mels": 64,
+  "fmin": 50,
+  "fmax": 7600,
+  "time_bins": 100,
+  "rms_normalization": true,
+  "log_floor": 1e-10
+}

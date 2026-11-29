@@ -1,0 +1,323 @@
+:root {
+  --blue:   #1e508c;
+  --light:  #f4f7fb;
+  --border: #d0daea;
+  --text:   #2c2c2c;
+  --muted:  #6b7280;
+}
+
+body { background: #eef2f7; }
+
+.jspsych-content { max-width: 760px !important; }
+
+/* ── Intro / break screens ── */
+.screen { text-align: left; padding: 10px 0; }
+.screen h2 { color: var(--blue); margin-top: 0; }
+.screen h3 { color: var(--blue); }
+.screen ul  { line-height: 1.9; }
+.screen .tag {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  border-radius: 4px;
+  padding: 2px 10px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+/* ── Listen prompt ── */
+.listen-wrap { text-align: center; padding: 30px 0 20px; }
+.listen-wrap .sound-label {
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.listen-wrap .sound-role {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--blue);
+}
+.listen-wrap .listen-hint {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 14px;
+}
+
+/* ── Survey ── */
+.survey-wrap { padding: 4px 0 12px; }
+.survey-wrap h4 {
+  font-size: 15px;
+  color: var(--muted);
+  font-weight: 500;
+  margin: 0 0 16px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.survey-item {
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-bottom: 14px;
+}
+.survey-question {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 14px;
+}
+.slider-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.slider-lbl {
+  font-size: 12.5px;
+  color: var(--muted);
+  width: 150px;
+  flex-shrink: 0;
+}
+.lbl-left  { text-align: right; }
+.lbl-right { text-align: left;  }
+.survey-slider {
+  flex: 1;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  box-sizing: border-box;
+  padding: 0;
+  border: 0;
+  height: 5px;
+  border-radius: 3px;
+  background: transparent;
+  cursor: pointer;
+  direction: ltr;
+}
+/* Keep vendor selectors separate: unsupported selectors invalidate a rule. */
+.survey-slider::-webkit-slider-runnable-track {
+  height: 5px;
+  border: 0;
+  border-radius: 3px;
+  background: #c5d3e8;
+}
+.survey-slider::-moz-range-track {
+  height: 5px;
+  border: 0;
+  border-radius: 3px;
+  background: #c5d3e8;
+}
+.survey-slider::-moz-range-progress {
+  height: 5px;
+  background: transparent;
+}
+.survey-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  margin-top: -7.5px;
+  border-radius: 50%;
+  background: var(--blue);
+  cursor: pointer;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,.25);
+}
+.survey-slider::-moz-range-thumb {
+  appearance: none;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--blue);
+  cursor: pointer;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,.25);
+}
+
+/* ── Phase / section tag ── */
+.screen-tag {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  border-radius: 4px;
+  padding: 2px 10px;
+  font-size: 13px;
+  letter-spacing: .04em;
+  margin-bottom: 12px;
+}
+
+/* ── Phase 2 — A/B choice buttons ── */
+.p2-btn-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.p2-choice-btn {
+  padding: 10px 24px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color .15s, background .15s, color .15s;
+}
+.p2-choice-btn:hover {
+  border-color: var(--blue);
+  background: #eef4fb;
+}
+.p2-choice-btn.selected {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+}
+
+/* ── Disabled submit state ── */
+.jspsych-btn.btn-disabled,
+.jspsych-btn:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+/* ── Landing page ── */
+.landing {
+  max-width: 640px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: left;
+}
+.landing h1 { color: var(--blue); }
+.landing-cards {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.landing-card {
+  flex: 1;
+  min-width: 220px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px 22px;
+  text-decoration: none;
+  color: var(--text);
+  display: block;
+  transition: border-color .15s, box-shadow .15s;
+}
+.landing-card:hover {
+  border-color: var(--blue);
+  box-shadow: 0 2px 10px rgba(30,80,140,.12);
+}
+.landing-card h3 { color: var(--blue); margin: 0 0 8px; }
+.landing-card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+/* Give the audibility decision room without enlarging the rating forms. */
+.audibility-screen {
+  width: min(900px, 90vw);
+  min-height: 32vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.audibility-screen .audibility-question {
+  font-size: clamp(28px, 4vw, 46px);
+  line-height: 1.3;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Survey revision: readable instructions, midpoint ticks and combined answers. */
+.instruction-list { text-align:left; line-height:1.65; }
+.instruction-list li { margin: 12px 0; }
+.audibility-options { border:0; padding:0; margin:0 0 20px; text-align:left; }
+.audibility-options legend { font-size:clamp(22px, 2.8vw, 30px); font-weight:600; margin-bottom:14px; }
+.audibility-options label { display:block; padding:9px 12px; margin:5px 0; border:1px solid var(--border); border-radius:6px; cursor:pointer; }
+.audibility-options input { margin-right:8px; }
+.rating-track { position:relative; flex:1; min-width:120px; padding-bottom:23px; padding-top:12px; }
+.rating-track .survey-slider { display:block; width:100%; margin:0; position:relative; z-index:1; }
+.rating-midpoint { position:absolute; left:50%; transform:translateX(-50%); top:6px; height:18px; border-left:2px solid #52637b; pointer-events:none; }
+.rating-midpoint-label { position:absolute; left:50%; top:28px; transform:translateX(-50%); white-space:nowrap; font-size:12px; }
+.survey-slider:focus-visible { outline:2px solid var(--blue); outline-offset:5px; }
+.phase-one-survey { max-width:900px; }
+.phase-one-survey .survey-question { font-size:17px; line-height:1.4; }
+[hidden] { display:none !important; }
+.calibration-samples { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+#final-feedback { text-align:left; }
+#final-feedback textarea { display:block; box-sizing:border-box; width:100%; margin:10px 0 24px; font:inherit; padding:10px; }
+#final-feedback label[for] { display:block; font-weight:600; }
+@media (max-width:650px) {
+  .slider-row { gap:8px; }
+  .slider-lbl { width:85px; font-size:12px; }
+  .survey-item { padding:14px 10px; }
+}
+
+/* Matching section headings with smaller, regular-weight supporting text. */
+#final-feedback .audibility-options legend,
+#final-feedback label[for="general-feedback"] {
+  font-family:inherit;
+  font-size:16px;
+  font-weight:700;
+  line-height:1.5;
+}
+#final-feedback .audibility-options label,
+#final-feedback label[for="volume-reason"],
+#final-feedback p {
+  font-family:inherit;
+  font-size:14px;
+  font-weight:400;
+  line-height:1.5;
+}
+#final-feedback label[for="general-feedback"] { margin-top:28px; }
+
+
+/* Compact audibility controls leave more room for the paired ratings. */
+.jspsych-content:has(.paired-survey) {
+  width: min(100%, 980px);
+  max-width: 980px !important;
+  margin: clamp(12px, 4vh, 36px) auto auto;
+}
+.paired-audibility {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+}
+.paired-audibility .audibility-options {
+  min-width: 0;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.paired-audibility legend {
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+.paired-audibility label { padding: 5px 9px; margin: 3px 0; }
+.paired-survey #paired-ratings { margin-top: clamp(20px, 4vh, 32px); }
+.paired-survey #paired-ratings:has(> .emotion-survey) { margin-top: clamp(36px, 9vh, 88px); }
+.paired-survey #paired-ratings > .survey-wrap { padding-top: 0; }
+.emotion-survey h2 { margin: 8px 0 4px; }
+.emotion-survey p { margin: 4px 0; }
+.paired-survey .survey-item { padding: 12px 14px; margin-bottom: 8px; }
+.paired-survey .survey-question { font-size: 17px; margin-bottom: 9px; }
+.paired-survey .slider-lbl { width: clamp(76px, 14vw, 116px); }
+.paired-survey .survey-slider { height: 8px; }
+.paired-survey .survey-slider::-webkit-slider-runnable-track { height: 8px; }
+.paired-survey .survey-slider::-moz-range-track { height: 8px; }
+.paired-survey .survey-slider::-webkit-slider-thumb {
+  width: 24px;
+  height: 24px;
+  margin-top: -8px;
+}
+.paired-survey .survey-slider::-moz-range-thumb { width: 24px; height: 24px; }
+
+@media (max-width: 560px) {
+  .paired-audibility { grid-template-columns: 1fr; }
+  .paired-survey .rating-track { min-width: 0; }
+}

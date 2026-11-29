@@ -1,0 +1,458 @@
+{
+  "phase2": [
+    {
+      "alpha": null,
+      "condition": "diverse",
+      "context": null,
+      "edit_id": null,
+      "h2h_ms": null,
+      "method": "semantic_editor",
+      "pairType": "edited_edited",
+      "pk_db": null,
+      "pool": "training",
+      "raw_source_id": null,
+      "segment": null,
+      "soundA": {
+        "audioPath": "/static/stimulis/training/phase2/01_a_sneakers_metal_sad_0000__edit_16__alpha_m2p132299__second_5-10s.wav",
+        "durationSeconds": 5,
+        "soundId": "01_a_sneakers_metal_sad_0000__edit_16__alpha_m2p132299__second_5-10s",
+        "soundType": "training",
+        "sourceId": "sneakers_metal_sad_0000",
+        "stimType": "edited",
+        "segment": "second",
+        "alpha": -2.132299,
+        "edit_id": 16
+      },
+      "soundB": {
+        "audioPath": "/static/stimulis/training/phase2/01_b_fast_trainer_wood_chunk_045__edit_11__alpha_p6p387306__second_5-10s.wav",
+        "durationSeconds": 5,
+        "soundId": "01_b_fast_trainer_wood_chunk_045__edit_11__alpha_p6p387306__second_5-10s",
+        "soundType": "training",
+        "sourceId": "fast_trainer_wood_chunk_045",
+        "stimType": "edited",
+        "segment": "second",
+        "alpha": 6.387306,
+        "edit_id": 11
+      },
+      "soundId": "01_a_sneakers_metal_sad_0000__edit_16__alpha_m2p132299__second_5-10s:01_b_fast_trainer_wood_chunk_045__edit_11__alpha_p6p387306__second_5-10s",
+      "soundType": "training",
+      "source_id": null,
+      "source_key": null,
+      "training": true,
+      "trialIndex": 0,
+      "trialKey": "phase2:training:0"
+    },
+    {
+      "alpha": null,
+      "condition": "diverse",
+      "context": null,
+      "edit_id": null,
+      "h2h_ms": null,
+      "method": "semantic_editor",
+      "pairType": "edited_edited",
+      "pk_db": null,
+      "pool": "training",
+      "raw_source_id": null,
+      "segment": "second",
+      "soundA": {
+        "audioPath": "/static/stimulis/training/phase2/02_a_leaves_1_chunk_019__edit_15__alpha_p1p682909__second_5-10s.wav",
+        "durationSeconds": 5,
+        "soundId": "02_a_leaves_1_chunk_019__edit_15__alpha_p1p682909__second_5-10s",
+        "soundType": "training",
+        "sourceId": "leaves_1_chunk_019",
+        "stimType": "edited",
+        "segment": "second",
+        "alpha": 1.682909,
+        "edit_id": 15
+      },
+      "soundB": {
+        "audioPath": "/static/stimulis/training/phase2/02_a_dress_shoes_2__edit_04__alpha_m4p310235__second_5-10s.wav",
+        "durationSeconds": 5,
+        "soundId": "02_a_dress_shoes_2__edit_04__alpha_m4p310235__second_5-10s",
+        "soundType": "training",
+        "sourceId": "dress_shoes_2",
+        "stimType": "edited",
+        "segment": "second",
+        "alpha": -4.310235,
+        "edit_id": 4
+      },
+      "soundId": "02_a_leaves_1_chunk_019__edit_15__alpha_p1p682909__second_5-10s:02_a_dress_shoes_2__edit_04__alpha_m4p310235__second_5-10s",
+      "soundType": "training",
+      "source_id": null,
+      "source_key": null,
+      "training": true,
+      "trialIndex": 1,
+      "trialKey": "phase2:training:1"
+    },
+    {
+      "alpha": -73.762776,
+      "condition": "diverse",
+      "context": null,
+      "edit_id": 24,
+      "edited": {
+        "audioPath": "/static/stimulis/training/phase2/02_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "02_edited",
+        "soundType": "training",
+        "sourceId": "wood",
+        "stimType": "edited"
+      },
+      "h2h_ms": null,
+      "method": "semantic_editor",
+      "original": {
+        "audioPath": "/static/stimulis/training/phase2/02_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "02_reference",
+        "soundType": "training",
+        "sourceId": "wood",
+        "stimType": "original"
+      },
+      "pairType": "original_edit",
+      "pk_db": null,
+      "pool": "training",
+      "raw_source_id": "wood",
+      "reference": {
+        "audioPath": "/static/stimulis/training/phase2/02_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "02_reference",
+        "soundType": "training",
+        "sourceId": "wood",
+        "stimType": "original"
+      },
+      "segment": "first",
+      "soundA": {
+        "audioPath": "/static/stimulis/training/phase2/02_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "02_reference",
+        "soundType": "training",
+        "sourceId": "wood",
+        "stimType": "original"
+      },
+      "soundB": {
+        "audioPath": "/static/stimulis/training/phase2/02_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "02_edited",
+        "soundType": "training",
+        "sourceId": "wood",
+        "stimType": "edited"
+      },
+      "soundId": "wood:24:first",
+      "soundType": "training",
+      "sound_A_role": "reference",
+      "sound_B_role": "transformed",
+      "source_id": "wood",
+      "source_key": "wood",
+      "training": true,
+      "transformed": {
+        "audioPath": "/static/stimulis/training/phase2/02_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "02_edited",
+        "soundType": "training",
+        "sourceId": "wood",
+        "stimType": "edited"
+      },
+      "trialIndex": 2,
+      "trialKey": "phase2:training:2"
+    }
+  ],
+  "phase1": [
+    {
+      "audioPath": "/static/stimulis/training/phase1/01_sound.wav",
+      "durationSeconds": 5,
+      "soundId": "01_sound",
+      "soundType": "training",
+      "sourceId": "gravel",
+      "stimType": "original",
+      "trialIndex": 0,
+      "training": true,
+      "trialKey": "phase1:training:0"
+    },
+    {
+      "alpha": 6.23712,
+      "condition": "youtube",
+      "context": "isolated",
+      "durationSeconds": 5,
+      "edit_id": 8,
+      "h2h_ms": null,
+      "method": "semantic_editor",
+      "pk_db": null,
+      "raw_source_id": "clip_10_10m03s_residual",
+      "segment": "second",
+      "sourceId": "clip_10_10m03s_residual",
+      "source_id": "clip_10_10m03s_residual",
+      "source_key": "clip:10",
+      "stimType": "edited",
+      "audioPath": "/static/stimulis/training/phase1/02_clip10_edit08_second.wav",
+      "soundId": "02_clip10_edit08_second",
+      "soundType": "training",
+      "pool": "training",
+      "trialIndex": 1,
+      "training": true,
+      "trialKey": "phase1:training:1"
+    },
+    {
+      "soundId": "silence",
+      "soundType": "training",
+      "audioPath": "/static/stimulis/training/phase1/03_silence.wav",
+      "durationSeconds": 5,
+      "trialIndex": 2,
+      "training": true,
+      "trialKey": "phase1:training:2"
+    },
+    {
+      "audioPath": "/static/stimulis/training/phase1/02_sound.wav",
+      "durationSeconds": 5,
+      "soundId": "02_sound",
+      "soundType": "training",
+      "sourceId": "wood",
+      "stimType": "edited",
+      "trialIndex": 3,
+      "training": true,
+      "trialKey": "phase1:training:3"
+    }
+  ],
+  "phase3": [
+    {
+      "alpha": 2.062249,
+      "condition": "diverse",
+      "context": null,
+      "edit_id": 23,
+      "h2h_ms": null,
+      "method": "semantic_editor",
+      "pairType": "original_edit",
+      "pk_db": null,
+      "pool": "training",
+      "raw_source_id": "slow_trainer_wood_chunk_041",
+      "reference": {
+        "audioPath": "/static/stimulis/training/phase3/01_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "01_reference",
+        "soundType": "training",
+        "sourceId": "slow_trainer_wood_chunk_041",
+        "stimType": "original"
+      },
+      "segment": "second",
+      "soundA": {
+        "audioPath": "/static/stimulis/training/phase3/01_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "01_reference",
+        "soundType": "training",
+        "sourceId": "slow_trainer_wood_chunk_041",
+        "stimType": "original"
+      },
+      "soundB": {
+        "audioPath": "/static/stimulis/training/phase3/01_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "01_edited",
+        "soundType": "training",
+        "sourceId": "slow_trainer_wood_chunk_041",
+        "stimType": "edited"
+      },
+      "soundId": "slow_trainer_wood_chunk_041:23:second",
+      "soundType": "training",
+      "sound_A_role": "reference",
+      "sound_B_role": "transformed",
+      "source_id": "slow_trainer_wood_chunk_041",
+      "source_key": "slow_trainer_wood_chunk_041",
+      "training": true,
+      "transformed": {
+        "audioPath": "/static/stimulis/training/phase3/01_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "01_edited",
+        "soundType": "training",
+        "sourceId": "slow_trainer_wood_chunk_041",
+        "stimType": "edited"
+      },
+      "trialIndex": 0,
+      "trialKey": "phase3:training:0",
+      "original": {
+        "audioPath": "/static/stimulis/training/phase3/01_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "01_reference",
+        "soundType": "training",
+        "sourceId": "slow_trainer_wood_chunk_041",
+        "stimType": "original"
+      },
+      "edited": {
+        "audioPath": "/static/stimulis/training/phase3/01_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "01_edited",
+        "soundType": "training",
+        "sourceId": "slow_trainer_wood_chunk_041",
+        "stimType": "edited"
+      }
+    },
+    {
+      "alpha": 0.818172,
+      "condition": "youtube",
+      "context": "isolated",
+      "edit_id": 25,
+      "h2h_ms": null,
+      "method": "semantic_editor",
+      "pairType": "original_edit",
+      "pk_db": null,
+      "pool": "training",
+      "raw_source_id": "forest_01_target",
+      "reference": {
+        "audioPath": "/static/stimulis/training/phase3/02_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "02_reference",
+        "soundType": "training",
+        "sourceId": "forest_01_target",
+        "stimType": "original"
+      },
+      "segment": "second",
+      "soundA": {
+        "audioPath": "/static/stimulis/training/phase3/02_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "02_reference",
+        "soundType": "training",
+        "sourceId": "forest_01_target",
+        "stimType": "original"
+      },
+      "soundB": {
+        "audioPath": "/static/stimulis/training/phase3/02_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "02_edited",
+        "soundType": "training",
+        "sourceId": "forest_01_target",
+        "stimType": "edited"
+      },
+      "soundId": "forest_01:25:second",
+      "soundType": "training",
+      "sound_A_role": "reference",
+      "sound_B_role": "transformed",
+      "source_id": "forest_01_target",
+      "source_key": "forest_01",
+      "training": true,
+      "transformed": {
+        "audioPath": "/static/stimulis/training/phase3/02_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "02_edited",
+        "soundType": "training",
+        "sourceId": "forest_01_target",
+        "stimType": "edited"
+      },
+      "trialIndex": 1,
+      "trialKey": "phase3:training:1",
+      "original": {
+        "audioPath": "/static/stimulis/training/phase3/02_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "02_reference",
+        "soundType": "training",
+        "sourceId": "forest_01_target",
+        "stimType": "original"
+      },
+      "edited": {
+        "audioPath": "/static/stimulis/training/phase3/02_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "02_edited",
+        "soundType": "training",
+        "sourceId": "forest_01_target",
+        "stimType": "edited"
+      }
+    },
+    {
+      "alpha": -0.574324,
+      "condition": "youtube_background",
+      "context": "background",
+      "edit_id": 24,
+      "h2h_ms": null,
+      "method": "semantic_editor",
+      "pairType": "original_edit",
+      "pk_db": null,
+      "pool": "training",
+      "raw_source_id": "clip_10_10m03s_residual",
+      "reference": {
+        "audioPath": "/static/stimulis/training/phase3/03_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "03_reference",
+        "soundType": "training",
+        "sourceId": "clip_10_10m03s_residual",
+        "stimType": "original"
+      },
+      "segment": "second",
+      "soundA": {
+        "audioPath": "/static/stimulis/training/phase3/03_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "03_reference",
+        "soundType": "training",
+        "sourceId": "clip_10_10m03s_residual",
+        "stimType": "original"
+      },
+      "soundB": {
+        "audioPath": "/static/stimulis/training/phase3/03_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "03_edited",
+        "soundType": "training",
+        "sourceId": "clip_10_10m03s_residual",
+        "stimType": "edited"
+      },
+      "soundId": "clip:10:24:second",
+      "soundType": "training",
+      "sound_A_role": "reference",
+      "sound_B_role": "transformed",
+      "source_id": "clip_10_10m03s_residual",
+      "source_key": "clip:10",
+      "training": true,
+      "transformed": {
+        "audioPath": "/static/stimulis/training/phase3/03_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "03_edited",
+        "soundType": "training",
+        "sourceId": "clip_10_10m03s_residual",
+        "stimType": "edited"
+      },
+      "trialIndex": 2,
+      "trialKey": "phase3:training:2",
+      "original": {
+        "audioPath": "/static/stimulis/training/phase3/03_reference.wav",
+        "durationSeconds": 5,
+        "soundId": "03_reference",
+        "soundType": "training",
+        "sourceId": "clip_10_10m03s_residual",
+        "stimType": "original"
+      },
+      "edited": {
+        "audioPath": "/static/stimulis/training/phase3/03_edited.wav",
+        "durationSeconds": 5,
+        "soundId": "03_edited",
+        "soundType": "training",
+        "sourceId": "clip_10_10m03s_residual",
+        "stimType": "edited"
+      }
+    },
+    {
+      "alpha": null,
+      "condition": "concrete",
+      "context": null,
+      "edit_id": null,
+      "h2h_ms": null,
+      "method": "unedited",
+      "pairType": "original_original",
+      "pk_db": null,
+      "pool": "training",
+      "soundA": {
+        "audioPath": "/static/stimulis/training/phase3/04_a_socks_concrete_5s.wav",
+        "durationSeconds": 5,
+        "soundId": "04_a_socks_concrete_5s",
+        "soundType": "training",
+        "sourceId": "socks_concrete_training4",
+        "stimType": "original"
+      },
+      "soundB": {
+        "audioPath": "/static/stimulis/training/phase3/04_b_heels_concrete_5s.wav",
+        "durationSeconds": 5,
+        "soundId": "04_b_heels_concrete_5s",
+        "soundType": "training",
+        "sourceId": "heels_concrete_training4",
+        "stimType": "original"
+      },
+      "soundId": "socks_heels_concrete_training4",
+      "soundType": "training",
+      "training": true,
+      "trialIndex": 3,
+      "trialKey": "phase3:training:3"
+    }
+  ]
+}

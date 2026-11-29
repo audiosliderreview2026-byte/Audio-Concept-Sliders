@@ -1,0 +1,32 @@
+{
+  "Edited": {
+    "n": 4720.0,
+    "sources": 236.0,
+    "own_prompt_alignment": 0.10620100051164627,
+    "own_adjective_alignment": 0.13273967802524567,
+    "own_prompt_gain": 0.028370752930641174,
+    "signed_pole_alignment": 0.011378734671191108,
+    "pole_direction_accuracy": 0.559957627118644,
+    "adjective_pole_accuracy": 0.600635593220339,
+    "direct_pole_accuracy": 0.5690677966101695,
+    "within_prompt_diversity": 0.363428433267929
+  },
+  "Generated": {
+    "n": 3200.0,
+    "sources": 160.0,
+    "own_prompt_alignment": 0.11224955320358276,
+    "own_adjective_alignment": 0.09990746527910233,
+    "own_prompt_gain": 0.03743760287761688,
+    "signed_pole_alignment": -0.0033782249515206786,
+    "pole_direction_accuracy": 0.4759375,
+    "adjective_pole_accuracy": 0.431875,
+    "direct_pole_accuracy": 0.470625,
+    "within_prompt_diversity": 0.42512065316963304
+  },
+  "projection_variance_explained": [
+    0.3147702217102051,
+    0.08418690413236618
+  ],
+  "projection_display_per_adjective": 40,
+  "diversity_ratio_edited_to_generated": 0.8548830327537924
+}
