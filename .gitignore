@@ -44,3 +44,8 @@ evaluation/figures/output/
 
 # Curated public website audio (exact study playback files).
 !demo/audio/*.wav
+
+
+# Lossless browsing collection is downloaded from the demo release.
+demo/library-audio/
+.site/
