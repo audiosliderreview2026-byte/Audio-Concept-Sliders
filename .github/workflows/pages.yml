@@ -22,7 +22,9 @@ jobs:
       - name: Download library release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download demo-library-v1 --repo "$GITHUB_REPOSITORY" --pattern demo-library-lossless-v1.tar.gz --dir "$RUNNER_TEMP"
+        run: |
+          gh release download demo-library-v1 --repo "$GITHUB_REPOSITORY" --pattern demo-library-lossless-v1.tar.gz --dir "$RUNNER_TEMP"
+          gh release download prompt-listening-v1 --repo "$GITHUB_REPOSITORY" --pattern prompt-demo-audio-v1.tar.gz --dir "$RUNNER_TEMP"
       - name: Assemble the listening website
         run: |
           mkdir -p .site/demo
@@ -30,6 +32,10 @@ jobs:
           cp demo/*.html demo/*.css demo/*.js demo/*.json demo/*.md .site/demo/
           cp -R demo/audio .site/demo/audio
           python demo/fetch_library.py --archive "$RUNNER_TEMP/demo-library-lossless-v1.tar.gz" --destination .site/demo/library-audio
+          # Dataset FLAC remains in its lossless release; stream both prompt
+          # corpora with identical settings to keep the published site below 1 GB.
+          python -c "import json; from pathlib import Path; m=json.loads(Path('demo/library.json').read_text()); [(Path('.site/demo')/i['losslessFile']).unlink() for i in m['items'] if i['kind']=='training']"
+          python demo/fetch_prompt_audio.py --archive "$RUNNER_TEMP/prompt-demo-audio-v1.tar.gz" --destination .site/demo/prompt-audio
           python -c "from pathlib import Path; n=sum(p.stat().st_size for p in Path('.site').rglob('*') if p.is_file()); print('Site bytes:', n); assert n<1000000000"
       - uses: actions/upload-pages-artifact@v3
         with:

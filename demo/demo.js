@@ -4,6 +4,8 @@ const $ = id => document.getElementById(id);
 let data, activeCase = 0, activeClip = 0, lastEdit = null, playingKey = null, family = '';
 let naturalnessCase = 0, naturalnessClip = 0, preservationCase = 0, preservationClip = 0;
 const audio = new Audio();
+const loadingControls=['play-main','case-previous','case-next','alpha-slider','play-naturalness','play-preservation-original','play-preservation-edit'];
+loadingControls.forEach(id=>{if($(id))$(id).disabled=true;});
 audio.preload = 'none';
 const alpha = value => (value < 0 ? '−' : '+') + Math.abs(value).toFixed(2);
 const currentCase = () => data.emotion[activeCase];
@@ -29,9 +31,10 @@ function updatePlaying() {
   const mainPlaying = playing && playingKey === mainKey();
   $('play-main').textContent = mainPlaying ? 'Ⅱ' : '▶';
   $('play-main').setAttribute('aria-label', (mainPlaying ? 'Pause' : 'Play') + ' selected sound');
-  $('play-naturalness').textContent = playing && playingKey === 'naturalness' ? 'Ⅱ Pause sound' : '▶ Listen to selected sound';
+  if ($('play-naturalness')) $('play-naturalness').textContent = playing && playingKey === 'naturalness' ? 'Ⅱ Pause sound' : '▶ Listen to selected sound';
   for (const type of ['original', 'edit']) {
     const btn = $('play-preservation-' + type), isPlaying = playing && playingKey === 'preservation-' + type;
+    if (!btn) continue;
     btn.classList.toggle('active', isPlaying);
     btn.querySelector('strong').textContent = (isPlaying ? 'Ⅱ ' : '▶ ') + (type === 'original' ? 'Original' : 'Edited');
     btn.setAttribute('aria-label', (isPlaying ? 'Pause ' : 'Play ') + type + ' preservation sound');
@@ -127,12 +130,12 @@ $('compare').addEventListener('click', () => selectClip(activeClip === originalI
 $('seek').addEventListener('input', event => { if (playingKey === mainKey() && Number.isFinite(audio.duration)) audio.currentTime = Number(event.target.value); });
 $('case-select').addEventListener('change', e => selectCase(e.target.value));
 for (const [id, change] of [['case-previous', -1], ['case-next', 1]]) $(id).addEventListener('click', () => { const indices = visibleCases(); selectCase(indices[(indices.indexOf(activeCase) + change + indices.length) % indices.length]); });
-$('play-naturalness').addEventListener('click', () => toggle(taskClip('naturalness'), 'naturalness'));
+$('play-naturalness')?.addEventListener('click', () => toggle(taskClip('naturalness'), 'naturalness'));
 for (const phase of ['naturalness', 'preservation']) {
-  $(phase + '-case').addEventListener('change', e => setTaskCase(phase, e.target.value));
-  $(phase + '-clip').addEventListener('change', e => setTaskClip(phase, e.target.value));
+  $(phase + '-case')?.addEventListener('change', e => setTaskCase(phase, e.target.value));
+  $(phase + '-clip')?.addEventListener('change', e => setTaskClip(phase, e.target.value));
 }
-for (const type of ['original', 'edit']) $('play-preservation-' + type).addEventListener('click', () => toggle(type === 'original' ? original(taskCase('preservation')) : taskClip('preservation'), 'preservation-' + type));
+for (const type of ['original', 'edit']) $('play-preservation-' + type)?.addEventListener('click', () => toggle(type === 'original' ? original(taskCase('preservation')) : taskClip('preservation'), 'preservation-' + type));
 audio.addEventListener('timeupdate', () => {
   if (playingKey !== mainKey()) return;
   const progress = audio.currentTime / currentClip().duration;
@@ -152,9 +155,10 @@ fetch('samples.json').then(response => { if (!response.ok) throw new Error('Mani
     const button = document.createElement('button'); button.className = 'case-tab'; button.dataset.family = name; button.textContent = name || 'All 16 recordings';
     button.addEventListener('click', () => filterCases(name)); return button;
   }));
+  loadingControls.forEach(id=>{if($(id))$(id).disabled=false;});
   filterCases('');
-  for (const phase of ['naturalness', 'preservation']) { fillCases($(phase + '-case'), data[phase]); setTaskCase(phase, 0); }
+  for (const phase of ['naturalness', 'preservation']) { if (!$(phase + '-case')) continue; fillCases($(phase + '-case'), data[phase]); setTaskCase(phase, 0); }
   const source = original(data.emotion[0]).waveform, max = Math.max(...source, .00001);
-  $('hero-wave').replaceChildren(...source.filter((_, i) => i % 2 === 0).map((value, index) => { const bar = document.createElement('i'); bar.style.height = Math.max(5, value / max * 105) + 'px'; bar.style.opacity = .5 + .5 * index / 50; return bar; }));
+  $('hero-wave')?.replaceChildren(...source.filter((_, i) => i % 2 === 0).map((value, index) => { const bar = document.createElement('i'); bar.style.height = Math.max(5, value / max * 105) + 'px'; bar.style.opacity = .5 + .5 * index / 50; return bar; }));
 }).catch(() => message('The listening examples could not be loaded. Please reload this page.'));
 })();

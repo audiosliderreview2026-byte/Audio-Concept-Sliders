@@ -1,14 +1,26 @@
-# Listening showcase
+# Listening showcase and shareable pages
 
-**Share one link:** https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/
+The [main listening hub](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/) retains its expanded showcases and integrated browser. There are also seven focused links for papers, methods documents and presentations:
 
-The landing page combines:
+| Page | Purpose |
+| --- | --- |
+| [Slider effect](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/slider.html) | The alpha-slider showcase directly, without the landing-page introduction |
+| [Phase 1](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/phase1.html) | Single-clip naturalness and artefact questions with the audibility gate |
+| [Phase 2](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/phase2.html) | A/B emotion task, including two markers on one shared scale |
+| [Phase 3](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/phase3.html) | Ground, walker and background questions with their conditional gates |
+| [Prompt editing](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/editing.html) | 236 common sources, each with 20 adjective edits and its neutral original |
+| [Prompt generation](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/generation.html) | 160 seeds for all 20 adjective prompts, plus neutral prompt controls |
+| [Complete library](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/library.html) | All five recording collections with filtering, comparison and downloads |
 
-- 16 phase-2 source examples across four categories, with every available edit within −10 ≤ alpha ≤ +10 and a matched original (25–29 edits each).
-- 16 examples each for the phase-1 naturalness/artefact task and phase-3 preservation task, with selectable versions.
-- The integrated recording browser: slider edits, study originals, prompt-edited training data, neutral training originals and the rebuilt Turchet grid. Filters, ranking, original comparisons and audio downloads all work directly on the landing page.
+The slider and evaluation pages each offer 16 source/excerpt examples, four per category, retaining every available alpha setting within ±10 (25–29 edits each). The phase pages use the study's question text and explain the procedure. They allow replay and illustrative responses but submit nothing. A/B is deliberately original/edit in these illustrations; the study balances order.
 
-The existing visual design and separate `library.html` route remain available. Only one player can sound at a time. Nothing is recorded from visitors. See [selection.md](selection.md) for selection rules, rating support and limitations.
+Prompt editing and generation have the same layout, with Maniacal and Tranquil first. Both keep every source/seed and adjective accessible. Their default ordering uses the same mean generic-footstep CLAP heuristic across the 20 adjective outputs. It is explicitly a browsing aid, not verified realism or an unbiased performance estimate. The editing corpus was already filtered. The two populations are not a randomized causal comparison. Prompt edits are training inputs, distinct from learned-alpha outputs.
+
+## Playback formats
+
+Study audio retains the exact lossless FLAC playback files, including saved RMS matching. The two complete prompt corpora and neutral training references use **identical Opus 56 kb/s constrained-VBR previews**, with no added loudness normalization. This lets the whole public site stay below the 1 GB Pages limit. Lossless WAV datasets remain available in the research release. Previews are not sample-identical to WAVs and should not replace them in acoustic analysis.
+
+Only the requested clip loads when played. No visitor answers, identifiers, analytics or third-party fonts are collected.
 
 ## Local preview
 
@@ -16,30 +28,34 @@ From the repository root:
 
 ```bash
 python demo/fetch_library.py
+python demo/fetch_prompt_audio.py
 python -m http.server 8080 --directory demo
 ```
 
-Open http://localhost:8080. Use an HTTP server because the page fetches JSON manifests. Playback files are fetched individually when played, not all at page load. The verified lossless bundle is downloaded once for local use and is ignored by Git.
+Open http://localhost:8080. HTTP is necessary for JSON loading. Both large media folders are ignored by Git. GitHub Pages fetches verified release archives automatically and omits redundant training FLAC copies from its site artifact; their original archive remains available.
 
-GitHub Pages publishes the same static files through `.github/workflows/pages.yml`, fetching the existing media release automatically. No Python server or user database is deployed to the website.
+## Rebuild
 
-## Rebuild featured examples
-
-With the current public library manifest and media:
+Featured study examples use public aggregate metadata:
 
 ```bash
 python demo/build_demo.py
+python demo/build_pages.py
 ```
 
-This uses aggregate library ratings and NumPy/soundfile to write `samples.json`. Each phase selects four sources per family; all available moderate-alpha variants are then retained. No private data or participant IDs are needed.
+The standalone HTML pages are generated by `build_pages.py`, including the phase questions from `app/static/js/questions_phase*.json`. Edit the builder and regenerate rather than changing only generated HTML.
 
-## Rebuild the full library
+To rebuild all media/metadata from source datasets:
 
 ```bash
-python scripts/fetch_assets.py --group app_audio training_audio
+python scripts/fetch_assets.py --group app_audio training_audio generated_prompt_audio
 python scripts/prepare_data.py
 python demo/build_library.py
+python demo/build_prompt_demos.py
 python demo/build_demo.py
+python demo/build_pages.py
 ```
 
-The library metadata includes only aggregate exact-clip/pair main-study ratings. Its ranking notes expose small counts and support tiers. Lossless FLAC preserves source samples, with no normalization or resampling. Rebuilding after an audio change requires publishing a matching new media release and updating `library-assets.json`; never point changed metadata at mismatched media. The media bundle remains in a GitHub release rather than normal Git history.
+NumPy, soundfile and ffmpeg with libopus are needed for media rebuilding; no Python server is deployed. `build_prompt_demos.py` uses the public `evaluation/prompt_comparison/clip_scores.csv` for ordering and patches the library with prompt previews and the generated collection. It uses relative portable identities for media filenames.
+
+Audio changes require publishing matching verified archives and updating `library-assets.json` or `prompt-assets.json`. `fetch_prompt_audio.py` validates SHA-256 and safe member paths. The normal Git checkout contains only code, HTML, aggregate metadata and the small legacy curated WAVs. See [selection.md](selection.md) for study-demo selection and [prompt-selection.md](prompt-selection.md) for the dataset comparison.

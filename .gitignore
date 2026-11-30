@@ -49,3 +49,6 @@ evaluation/figures/output/
 # Lossless browsing collection is downloaded from the demo release.
 demo/library-audio/
 .site/
+
+# Matched streaming previews for both prompt datasets.
+demo/prompt-audio/
