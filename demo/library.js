@@ -1,3 +1,4 @@
+(() => {
 'use strict';
 const el = id => document.getElementById(id);
 const player = el('browser-audio');
@@ -79,7 +80,11 @@ for(const id of ['source','alpha-limit','direction','adjective','pk','h2h','sort
 el('reset').addEventListener('click',()=>{HTMLFormElement.prototype.reset.call(el('filters'));el('rated-only').checked=false;updateFilters();refresh();});
 for(const [id,change] of [['previous',-1],['next',1]])el(id).addEventListener('click',()=>{page+=change;render();el('results-count').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});
 el('close-player').addEventListener('click',()=>{player.pause();player.removeAttribute('src');player.load();currentId=null;el('library-player').hidden=true;render();});
+player.addEventListener('play',()=>window.dispatchEvent(new CustomEvent('listening-audio',{detail:'library'})));
+window.addEventListener('listening-audio',e=>{if(e.detail!=='library')player.pause();});
 for(const type of ['play','pause','ended'])player.addEventListener(type,()=>{if(catalog.length)syncPlayback();});
 player.addEventListener('error',()=>{if(currentId)showError('Audio unavailable. Please reload or choose another sound.');});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)player.pause();});
 fetch('library.json').then(r=>{if(!r.ok)throw Error('Missing library');return r.json();}).then(data=>{catalog=data.items;byId=new Map(catalog.map(i=>[i.id,i]));for(const type of Object.keys(titles))el('count-'+type).textContent=(data.counts[type]||0).toLocaleString();const requested=new URL(location.href).searchParams.get('collection');selectKind(titles[requested]?requested:'edits');}).catch(()=>{showError('The sound library could not be loaded. Please reload this page.');el('results').setAttribute('aria-busy','false');});
+
+})();

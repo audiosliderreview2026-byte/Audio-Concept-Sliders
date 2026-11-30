@@ -1,51 +1,104 @@
-"""Build the static showcase from de-identified ratings and exact study playback WAVs.
-Run from the repository root after fetching app_audio:
-python demo/build_demo.py
+"""Build curated, multi-phase listening examples from the public library manifest.
+Run after demo/build_library.py and demo/fetch_library.py. No private database is
+needed: only the public aggregate ratings and lossless playback files are used.
 """
+from collections import defaultdict
 from pathlib import Path
-import argparse,sqlite3,json,shutil,hashlib
+import json
 import numpy as np
-import pandas as pd
-from scipy.io import wavfile
-ROOT=Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser(description=__doc__);p.add_argument('--audio-root',type=Path,default=ROOT/'app');a=p.parse_args()
-c=sqlite3.connect((ROOT/'data/subjective/results_anonymized.sqlite').as_uri()+'?mode=ro',uri=True)
-rows=c.execute("""SELECT t.prolific_id,t.phase,t.payload FROM trial_data t JOIN participants p USING(prolific_id)
-WHERE t.section='test' AND p.is_internal_test=0 AND (SELECT COUNT(*) FROM trial_data q WHERE q.prolific_id=t.prolific_id AND q.phase=t.phase AND q.section='test')>=CASE t.phase WHEN 'phase1' THEN 234 WHEN 'phase2' THEN 190 ELSE 180 END""").fetchall()
-phase={k:[] for k in ['phase1','phase2','phase3']}
-for pid,ph,payload in rows:
- d=json.loads(payload);d['participant']=pid;phase[ph].append(d)
-x=pd.DataFrame(phase['phase2']);x=x.loc[x.alpha.notna() & x.heard_sound_A.eq(True)&x.heard_sound_B.eq(True)].copy()
-x['shift']=np.where(x.sound_A_role.eq('reference'),x.Emotion_B-x.Emotion_A,x.Emotion_A-x.Emotion_B)
-x['path']=x.transformed.map(lambda s:s['audioPath']);x['refpath']=x.reference.map(lambda s:s['audioPath'])
-g=x.groupby(['source_id','segment','alpha','path','refpath']).agg(mean=('shift','mean'),sd=('shift','std'),n=('participant','nunique')).reset_index()
-specs=[('sneakers_metal','second','Sneakers on metal','Walker2 shared','A shared grid source, transformed along the calm–angry direction.',[-2.045,-1.68,1.92,3.37]),('dress_wood','first','Dress shoes on wood','Walker2 shared','The same wooden surface, with several emotional settings.',[-4.91,-3.61,2.14,5.54]),('hay_1','first','Walking on hay','Walker2 diverse','A second kind of source recording, beyond the shared grid centers.',[-5.68,-1.03,3.50,4.49])]
-manifest={'cases':[],'selection':{'cohort':int(x.participant.nunique()),'minimumRatings':2,'alphaWindow':[-12,12],'note':'Purposively selected examples with contrasting mean paired emotion ratings. They illustrate successful cases, not typical performance or a uniform monotonic relationship over all coefficients. Each point uses only listeners who rated that exact five-second edit/reference pair.'}}
-def asset(path,name):
- source=a.audio_root/path.lstrip('/');target=ROOT/'demo/audio'/f'{name}.wav'
- if not source.exists():raise FileNotFoundError(source)
- shutil.copyfile(source,target)
- rate,raw=wavfile.read(target);v=raw.astype(float)
- if raw.dtype.kind in 'iu':v/=2**(raw.dtype.itemsize*8-1)
- if v.ndim>1:v=np.mean(v,axis=1)
- chunks=np.array_split(v,100);peaks=[float(np.max(np.abs(b))) for b in chunks]
- return {'url':'audio/'+target.name,'sourcePath':path,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'duration':len(v)/rate,'waveform':peaks}
-for i,(source,segment,title,family,desc,alphas) in enumerate(specs):
- h=g.loc[g.source_id.eq(source)&g.segment.eq(segment)&g.n.ge(2)].copy();clips=[]
- assert h.refpath.nunique()==1, 'These edits do not share one exact original playback file.'
- for k,alpha in enumerate(alphas):
-  row=h.loc[(h.alpha-alpha).abs().idxmin()];assert abs(row.alpha-alpha)<.015
-  assert float(row.alpha)*float(row['mean'])>0, 'Review this example: the updated ratings no longer support the intended direction.'
-  clips.append(dict(alpha=float(row.alpha),meanShift=float(row['mean']),n=int(row.n),sd=float(row.sd),**asset(row.path,f'case-{i}-edit-{k}')))
- clips.sort(key=lambda v:v['alpha']);original={'alpha':None,**asset(h.refpath.iloc[0],f'case-{i}-original')}
- manifest['cases'].append(dict(id=source,title=title,family=family,description=desc,segment=segment,clips=[v for v in clips if v['alpha']<0]+[original]+[v for v in clips if v['alpha']>0]))
-# Phase 3: select a source with well-supported source-level preservation, not a maximum single rating.
-y=pd.DataFrame(phase['phase3']);y=y.loc[y.alpha.abs().between(1,5)&y.condition.astype(str).str.contains('background|residual',case=False,regex=True)].copy()
-if y.empty:
- y=pd.DataFrame(phase['phase3']);y=y.loc[y.alpha.abs().between(1,5)&y.environment.notna()].copy()
-y['quality']=y[['ground_type','walker_identity','environment']].mean(axis=1)
-scores=y.groupby('source_id').agg(score=('quality','mean'),n=('quality','count'));scores=scores.loc[scores.n.ge(4)].sort_values('score',ascending=False)
-source=scores.index[0];h=y.loc[y.source_id.eq(source)].copy();row=h.iloc[(h.alpha.abs()-3).abs().argmin()]
-manifest['preservation']={'title':'A scene, not just footsteps','alpha':float(row.alpha),'sourceId':source,'original':asset(row.reference['audioPath'],'preservation-original'),'edit':asset(row.transformed['audioPath'],'preservation-edit'),'selection':'Source selected using mean preservation across at least four eligible source trials; an edit near |alpha|=3 illustrates the task. Individual ratings are not displayed.'}
-(ROOT/'demo/samples.json').write_text(json.dumps(manifest,indent=2)+'\n')
-print('Built',len(manifest['cases']),'emotion examples and one preservation example; exact PCM levels retained.')
+import soundfile as sf
+
+ROOT = Path(__file__).resolve().parent
+FAMILIES = ['Walker2 diverse', 'Walker2 shared', 'Youtube isolated', 'Youtube with background']
+PER_FAMILY = 4
+ALPHA_LIMIT = 10
+
+
+def weighted(items, key):
+    values = [i['metrics'][key] for i in items if key in i['metrics']]
+    n = sum(v['n'] for v in values)
+    return (sum(v['mean'] * v['n'] for v in values) / n, n) if n else (None, 0)
+
+
+def score(items, phase):
+    if phase == 'emotion':
+        neg, nn = weighted([i for i in items if i['alpha'] < 0], 'emotion')
+        pos, pn = weighted([i for i in items if i['alpha'] > 0], 'emotion')
+        if min(nn, pn) < 3 or neg >= 0 or pos <= 0:
+            return None
+        return pos - neg
+    if phase == 'naturalness':
+        natural, n = weighted(items, 'naturalness')
+        defects, _ = weighted(items, 'artefacts')
+        return natural - defects if n >= 3 and defects is not None else None
+    ground, gn = weighted(items, 'ground')
+    walker, wn = weighted(items, 'walker')
+    return (ground + walker) / 2 if min(gn, wn) >= 3 else None
+
+
+def build():
+    catalog = json.loads((ROOT / 'library.json').read_text())['items']
+    by_id = {i['id']: i for i in catalog}
+    groups = defaultdict(list)
+    for item in catalog:
+        if item['kind'] == 'edits' and abs(item['alpha']) <= ALPHA_LIMIT:
+            groups[(item['family'], item['source'], item['segment'])].append(item)
+    manifest = {'version': 2, 'alphaLimit': ALPHA_LIMIT, 'recordings': {},
+                'selection': {'perFamily': PER_FAMILY, 'families': FAMILIES,
+                              'note': 'Source halves are curated using aggregate ratings. All available coefficients within ±10 are retained, including unrated or unsuccessful edits.'}}
+
+    def recording(item):
+        if item['id'] not in manifest['recordings']:
+            path = ROOT / item['url']
+            audio, rate = sf.read(path, always_2d=True)
+            mono_peak = np.max(np.abs(audio), axis=1)
+            envelope = [round(float(chunk.max()), 5) for chunk in np.array_split(mono_peak, 100)]
+            manifest['recordings'][item['id']] = {k: item[k] for k in
+                ['id', 'url', 'title', 'family', 'segment', 'duration', 'metrics']}
+            manifest['recordings'][item['id']].update(alpha=item.get('alpha'), waveform=envelope)
+        return item['id']
+
+    for phase in ['emotion', 'naturalness', 'preservation']:
+        cases = []
+        for family in FAMILIES:
+            eligible = []
+            for (fam, source, segment), items in groups.items():
+                if fam != family:
+                    continue
+                value = score(items, phase)
+                if value is not None:
+                    eligible.append((value, source, segment, items))
+            eligible.sort(key=lambda t: (-t[0], t[1], t[2]))
+            used = set()
+            for value, source, segment, items in eligible:
+                if source in used:
+                    continue
+                used.add(source)
+                reference_ids = {i['referenceId'] for i in items}
+                assert len(reference_ids) == 1, (family, source, segment, reference_ids)
+                reference = by_id[next(iter(reference_ids))]
+                ordered = sorted(items, key=lambda i: (i['alpha'], i['id']))
+                clips = ([i for i in ordered if i['alpha'] < 0] + [reference]
+                         + [i for i in ordered if i['alpha'] >= 0])
+                edits = [i for i in ordered if i['metrics'].get(
+                    {'emotion': 'emotion', 'naturalness': 'naturalness', 'preservation': 'ground'}[phase])]
+                # Start the overview on its original; task illustrations use a
+                # rated edit nearest |alpha|=3, not the highest-rated individual clip.
+                default = min(edits, key=lambda i: (abs(abs(i['alpha']) - 3), i['id']))
+                cases.append(dict(id=f'{family}/{source}/{segment}', title=items[0]['title'],
+                    family=family, source=source, segment=segment, selectionScore=round(value, 3),
+                    clips=[recording(i) for i in clips], defaultClip=default['id'],
+                    description=f'{"0–5 s" if segment == "first" else "5–10 s"} excerpt · {len(items)} edits + original · all available α within −10 to +10'))
+                if len(used) == PER_FAMILY:
+                    break
+            assert len(used) == PER_FAMILY, (phase, family, len(used))
+        manifest[phase] = cases
+    (ROOT / 'samples.json').write_text(json.dumps(manifest, indent=2) + '\n')
+    for phase in ['emotion', 'naturalness', 'preservation']:
+        print(phase, len(manifest[phase]), 'source examples;',
+              sum(len(c['clips'])-1 for c in manifest[phase]), 'edits')
+    print('Unique playback files:', len(manifest['recordings']))
+
+
+if __name__ == '__main__':
+    build()

@@ -1,29 +1,45 @@
 # Listening showcase
 
-A self-contained static website illustrating semantic editing and the three perceptual evaluation tasks, with an emphasis on calm–angry contrasts. All selected audio is bundled in `audio/`; visitors need no Python environment or dataset download.
+**Share one link:** https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/
 
-Run locally from this directory:
+The landing page combines:
+
+- 16 phase-2 source examples across four categories, with every available edit within −10 ≤ alpha ≤ +10 and a matched original (25–29 edits each).
+- 16 examples each for the phase-1 naturalness/artefact task and phase-3 preservation task, with selectable versions.
+- The integrated recording browser: slider edits, study originals, prompt-edited training data, neutral training originals and the rebuilt Turchet grid. Filters, ranking, original comparisons and audio downloads all work directly on the landing page.
+
+The existing visual design and separate `library.html` route remain available. Only one player can sound at a time. Nothing is recorded from visitors. See [selection.md](selection.md) for selection rules, rating support and limitations.
+
+## Local preview
+
+From the repository root:
 
 ```bash
-python -m http.server 8080
+python demo/fetch_library.py
+python -m http.server 8080 --directory demo
 ```
 
-Open http://localhost:8080. Use an HTTP server rather than opening `index.html` as a local file, because the page fetches `samples.json`.
+Open http://localhost:8080. Use an HTTP server because the page fetches JSON manifests. Playback files are fetched individually when played, not all at page load. The verified lossless bundle is downloaded once for local use and is ignored by Git.
 
-GitHub Pages serves this directory at `/Audio-Concept-Sliders/demo/` using the repository's existing Pages configuration. See [selection.md](selection.md) for the selection procedure and limitations. The page does not record visitor answers.
+GitHub Pages publishes the same static files through `.github/workflows/pages.yml`, fetching the existing media release automatically. No Python server or user database is deployed to the website.
 
-## Sound library
+## Rebuild featured examples
 
-`library.html` browses moderate-alpha slider outputs, study originals, prompt-edited training inputs and neutral training originals, and the rebuilt Turchet grid. All audio uses lossless FLAC with decoded PCM checked against its source WAV. The page filters metadata locally and only loads audio when requested. Main-study ratings are aggregated per exact clip/pair; no participant-level fields enter the library manifest.
+With the current public library manifest and media:
 
-For local playback, first run `python demo/fetch_library.py` from the repository root to fetch the verified audio archive. The GitHub Pages workflow does this automatically and publishes only website files, keeping research code/data out of the site artifact. The media bundle stays in a GitHub release rather than normal Git history.
+```bash
+python demo/build_demo.py
+```
 
-To rebuild metadata and lossless media from the study/training assets:
+This uses aggregate library ratings and NumPy/soundfile to write `samples.json`. Each phase selects four sources per family; all available moderate-alpha variants are then retained. No private data or participant IDs are needed.
+
+## Rebuild the full library
 
 ```bash
 python scripts/fetch_assets.py --group app_audio training_audio
 python scripts/prepare_data.py
 python demo/build_library.py
+python demo/build_demo.py
 ```
 
-Rebuilding after a data change requires packaging and publishing the corresponding new library-audio release and updating `library-assets.json` before deployment; never point a changed manifest at mismatched media. `library.json` states collection counts and the alpha cap. The library's ranking notes explain support tiers and each score.
+The library metadata includes only aggregate exact-clip/pair main-study ratings. Its ranking notes expose small counts and support tiers. Lossless FLAC preserves source samples, with no normalization or resampling. Rebuilding after an audio change requires publishing a matching new media release and updating `library-assets.json`; never point changed metadata at mismatched media. The media bundle remains in a GitHub release rather than normal Git history.

@@ -1,8 +1,6 @@
 # Audio Concept Sliders
 
-**[Browse the sound library](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/library.html)** — moderate-alpha edits, originals, training inputs and the rebuilt Turchet grid.
-
-**[Listen to the interactive demo](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/)** — compare originals and emotional edits, and explore the listening-study tasks.
+**[Listen and browse all recordings](https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/)** — 16 featured recordings for each listening-study phase, all their available alpha settings within −10 to +10, and the complete sound library of edits, originals, training inputs and the rebuilt Turchet grid.
 
 Training, evaluation and listening-study code for continuous semantic audio editing with AudioLDM2 LoRA concept sliders. The main application is calm–angry footstep editing.
 
