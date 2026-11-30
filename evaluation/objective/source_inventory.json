@@ -1,0 +1,174 @@
+{
+  "audited_on": "2026-11-30",
+  "description": "Correspondence to the original local evaluation folder; no audio, model binaries, notebook checkpoints or rendered notebook outputs are duplicated here.",
+  "files": [
+    {
+      "original_name": "XP123_objective_metrics.ipynb",
+      "repository_path": "evaluation/objective/objective_metrics.ipynb",
+      "source_sha256": "9a0f5bb376ca9c00230565943df3079be4ca8e69998cc6a578429af688eb1952",
+      "repository_sha256": "9cdeebbf6599b25686e8dd16dca653a316e73efbb2f66a61fdb3c9c83e7b0524",
+      "adaptation": "Portable notebook setup/paths and relative links; execution outputs cleared. CLAP local-cache flag is configurable; offline default unchanged.",
+      "cell_count": 46,
+      "changed_source_cells": [
+        0,
+        1,
+        10,
+        14
+      ]
+    },
+    {
+      "original_name": "XP2.ipynb",
+      "repository_path": "evaluation/objective/archive/xp2.ipynb",
+      "source_sha256": "bde937a25117c3d037fd0524384f85f7367c35a5e934622d518998d612916c89",
+      "repository_sha256": "3440e60dbedf6de7a115c4c89a99bd9446305b6dfceb8b3f694fb66bc7eb26a5",
+      "adaptation": "Portable notebook setup/paths and relative links; execution outputs cleared.",
+      "cell_count": 47,
+      "changed_source_cells": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "original_name": "XP3 Figure.ipynb",
+      "repository_path": "evaluation/objective/archive/xp3_figure.ipynb",
+      "source_sha256": "c7f3283e7564d7f8e4527593993bcefb8ef0b367600d33421489088bfc073a01",
+      "repository_sha256": "852a1bf9092b01e5767d6d3b4f17e0cc1e9d4daaa0daccb6b6a9914fd79362cd",
+      "adaptation": "Portable notebook setup/paths and relative links; execution outputs cleared.",
+      "cell_count": 8,
+      "changed_source_cells": [
+        0
+      ]
+    },
+    {
+      "original_name": "batch_lora_slider_nti_eval.py",
+      "repository_path": "evaluation/objective/batch_lora_slider_nti_eval.py",
+      "source_sha256": "65f3cd125c1dfc9b174aef5e65eeed7427d331b82b879c2f705f24df72ab4c48",
+      "repository_sha256": "65f3cd125c1dfc9b174aef5e65eeed7427d331b82b879c2f705f24df72ab4c48",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "clap-reference_barplot.py",
+      "repository_path": "evaluation/objective/clap-reference_barplot.py",
+      "source_sha256": "56cfbd24b04c87300a6a71419284a66ff9625867cda87e5ba71306932acdcf7c",
+      "repository_sha256": "56cfbd24b04c87300a6a71419284a66ff9625867cda87e5ba71306932acdcf7c",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "clap_reference_barplot.py",
+      "repository_path": "evaluation/objective/clap_reference_barplot.py",
+      "source_sha256": "56cfbd24b04c87300a6a71419284a66ff9625867cda87e5ba71306932acdcf7c",
+      "repository_sha256": "56cfbd24b04c87300a6a71419284a66ff9625867cda87e5ba71306932acdcf7c",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "compute_clap_pca_variance.py",
+      "repository_path": "evaluation/objective/compute_clap_pca_variance.py",
+      "source_sha256": "0db379739d791dd33f5b240c483318bca1bd1b69fb37419aa396c9db76a360af",
+      "repository_sha256": "0db379739d791dd33f5b240c483318bca1bd1b69fb37419aa396c9db76a360af",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "eval_existing_edits_gmm_likelihood.py",
+      "repository_path": "evaluation/objective/eval_existing_edits_gmm_likelihood.py",
+      "source_sha256": "e194f6b4420ebc24a9a16b10a8970777977f4a729ef0813f091f721e952d1495",
+      "repository_sha256": "e194f6b4420ebc24a9a16b10a8970777977f4a729ef0813f091f721e952d1495",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "eval_inversion_identity_baseline.py",
+      "repository_path": "evaluation/objective/eval_inversion_identity_baseline.py",
+      "source_sha256": "66a8d2eb11f80da3b08d2762a3059078ec9e5ed3b80a65b26406d066aa814f8b",
+      "repository_sha256": "66a8d2eb11f80da3b08d2762a3059078ec9e5ed3b80a65b26406d066aa814f8b",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "eval_lora_slider_clap.py",
+      "repository_path": "evaluation/objective/eval_lora_slider_clap.py",
+      "source_sha256": "12a861a6d31f63359f021d10295ea37edbe6ec5d7daabb4b2f3b493acca1f8c5",
+      "repository_sha256": "12a861a6d31f63359f021d10295ea37edbe6ec5d7daabb4b2f3b493acca1f8c5",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "eval_slider_gmm_likelihood.py",
+      "repository_path": "evaluation/objective/eval_slider_gmm_likelihood.py",
+      "source_sha256": "c088aa0207bbc0f6405bc489b8285a4394b40857cec87af55a645b4d95df0db4",
+      "repository_sha256": "c088aa0207bbc0f6405bc489b8285a4394b40857cec87af55a645b4d95df0db4",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "eval_slider_identity_loop.py",
+      "repository_path": "evaluation/objective/eval_slider_identity_loop.py",
+      "source_sha256": "2906b697fee81290f9fe0a4edb932780203a1d32cdf1139c5eedc86683e249ed",
+      "repository_sha256": "2906b697fee81290f9fe0a4edb932780203a1d32cdf1139c5eedc86683e249ed",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "eval_slider_identity_loop_optimized.py",
+      "repository_path": "evaluation/objective/eval_slider_identity_loop_optimized.py",
+      "source_sha256": "193bd377fc772d357c4bf0f37287217d49c03bb6692becb4183cdbb7e6074c5b",
+      "repository_sha256": "193bd377fc772d357c4bf0f37287217d49c03bb6692becb4183cdbb7e6074c5b",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "fit_gmm_clap_pca_score.py",
+      "repository_path": "evaluation/objective/fit_gmm_clap_pca_score.py",
+      "source_sha256": "f8e98a52ecc3134a9d253bd61742bfbc718689898689bfb50b8d1f82817ac7fe",
+      "repository_sha256": "87910ce2a336bfe3aba1fea5ca9abad248381887842ea1a03fe0ec20dde0c055",
+      "adaptation": "Corrected trailing main()s syntax typo; numerical method unchanged."
+    },
+    {
+      "original_name": "inference/batch_render_lora_slider_student_t.py",
+      "repository_path": "evaluation/objective/inference/batch_render_lora_slider_student_t.py",
+      "source_sha256": "b925815df5c7ebb5437c28c1bd559b6fc3dc344b8a20d7dd8b1ed70d802833c2",
+      "repository_sha256": "b925815df5c7ebb5437c28c1bd559b6fc3dc344b8a20d7dd8b1ed70d802833c2",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "lora_slider_listening_eval.py",
+      "repository_path": "evaluation/objective/lora_slider_listening_eval.py",
+      "source_sha256": "47e8ca3c6356e452f168aa3934b08b43b28f4c720f0d8267465e7bed9012e869",
+      "repository_sha256": "47e8ca3c6356e452f168aa3934b08b43b28f4c720f0d8267465e7bed9012e869",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "nti_supporting_scripts/eval_lora_slider_clap.py",
+      "repository_path": "evaluation/objective/nti_supporting_scripts/eval_lora_slider_clap.py",
+      "source_sha256": "3d68e26b0db12ea9b64529ad0452ad815440c5e55e091fed42c110576b15577c",
+      "repository_sha256": "3d68e26b0db12ea9b64529ad0452ad815440c5e55e091fed42c110576b15577c",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "nti_supporting_scripts/eval_slider_gmm_likelihood.py",
+      "repository_path": "evaluation/objective/nti_supporting_scripts/eval_slider_gmm_likelihood.py",
+      "source_sha256": "d8a8a32fd5b97a61cdf7bd253c6873cb88fdcc5c4ca2b28b10b24662c5aa5afd",
+      "repository_sha256": "d8a8a32fd5b97a61cdf7bd253c6873cb88fdcc5c4ca2b28b10b24662c5aa5afd",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "nti_supporting_scripts/eval_slider_identity_loop_optimized.py",
+      "repository_path": "evaluation/objective/nti_supporting_scripts/eval_slider_identity_loop_optimized.py",
+      "source_sha256": "cfd3dd98e49053bcd24e77451cdf6bf58b3ff89b512dba4b43c549f6ed6aae22",
+      "repository_sha256": "cfd3dd98e49053bcd24e77451cdf6bf58b3ff89b512dba4b43c549f6ed6aae22",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "plot_xp3_identity_loop.py",
+      "repository_path": "evaluation/objective/plot_xp3_identity_loop.py",
+      "source_sha256": "68d5d6b10098d298284aea0b035916eb30d6989029a764e009414a74b3ff1a5f",
+      "repository_sha256": "68d5d6b10098d298284aea0b035916eb30d6989029a764e009414a74b3ff1a5f",
+      "adaptation": "Identical Python source."
+    },
+    {
+      "original_name": "score_structured_gmm_dataset.py",
+      "repository_path": "evaluation/objective/score_structured_gmm_dataset.py",
+      "source_sha256": "4833bcc52e29636553b1982ad974acb6420e68870b4b32388b5ca9020aaee07a",
+      "repository_sha256": "4833bcc52e29636553b1982ad974acb6420e68870b4b32388b5ca9020aaee07a",
+      "adaptation": "Identical Python source."
+    }
+  ],
+  "additional_study_rendering_code": [
+    "training/audioldm2_slider/generate_slider_evaluation_updated.py",
+    "training/audioldm2_slider/reverse_slider_edits.py"
+  ]
+}

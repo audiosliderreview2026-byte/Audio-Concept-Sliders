@@ -1,0 +1,7 @@
+# CLAP extraction, PCA/GMM fitting and objective-results notebooks.
+# Use requirements-training.txt separately for AudioLDM2 rendering.
+-r requirements-analysis.txt
+torch==2.5.1
+torchaudio==2.5.1
+torchvision==0.20.1
+transformers==4.57.3

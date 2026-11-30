@@ -12,6 +12,7 @@ Training, evaluation and listening-study code for continuous semantic audio edit
 |---|---|
 | [checkpoints](checkpoints/README.md) | Released adapter catalog, checksums, usage and model-card templates |
 | [training](training/README.md) | Slider model, paired/unpaired training, inference, dataset preparation and cluster launch examples |
+| [evaluation](evaluation/README.md) | Evaluation index: GMM training, CLAP, rendering, identity metrics and result notebooks |
 | [evaluation/subjective](evaluation/subjective/README.md) | Three listening-study notebooks, trial construction and reviewed intensity/cadence measurements |
 | [evaluation/objective](evaluation/objective/README.md) | GMM plausibility, CLAP emotion/preservation, objective tables and the combined objective notebook |
 | [evaluation/figures](evaluation/figures/README.md) | Scripts that build the research figures |
@@ -49,6 +50,18 @@ jupyter lab
 ```
 
 Open the three clearly named notebooks in `evaluation/subjective/`. Basic ratings and timing analysis uses the included de-identified database and objective tables. Listening to clips and remeasuring acoustics requires `python scripts/fetch_assets.py --group app_audio study_audio_10s`. Notebook outputs are intentionally cleared to avoid publishing stale results or identifiers.
+
+## Objective evaluation
+
+The complete local evaluation source is under [evaluation/objective](evaluation/objective/README.md), including GMM training/scoring, CLAP metrics, identity controls and the renamed `XP123_objective_metrics.ipynb` result notebook. See the [render → fit → score → figures workflow](evaluation/objective/WORKFLOW.md).
+
+```bash
+python scripts/run_evaluation.py --list
+# CLAP/PCA/GMM scoring environment; rendering uses the training environment above.
+conda env create -f environment-objective.yml
+conda activate audio-concept-sliders-objective
+jupyter lab evaluation/objective/objective_metrics.ipynb
+```
 
 ## Data downloads
 

@@ -1,0 +1,10 @@
+# Scoring/analysis only. AudioLDM2 rendering uses environment.yml.
+name: audio-concept-sliders-objective
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - ffmpeg
+  - pip:
+      - -r requirements-objective.txt
