@@ -22,24 +22,14 @@ The evaluated case study is **calm–angry footstep editing**. This repository b
 ## From examples to a reusable control
 
 ```mermaid
-flowchart TB
-    subgraph construction["Construct the examples"]
-        direction LR
-        real["Real recordings"] --> event["Retrieve and isolate the event"]
-        event --> poles["Prompt-edit toward two semantic poles"]
-        poles --> lora["Learn one LoRA direction"]
-    end
-    subgraph editing["Edit a new recording"]
-        direction LR
-        input["Input recording"] --> inversion["DDIM inversion"]
-        inversion --> denoise["Denoise with signed strength alpha"]
-        denoise --> output["Edited audio"]
-    end
-    lora --> denoise
+flowchart LR
+    real["Real recordings<br/>Retrieve and isolate"] --> poles["Pole examples<br/>Source-conditioned edits"]
+    poles --> lora["Learned LoRA direction<br/>Frozen AudioLDM2 backbone"]
+    lora --> editing["New recording<br/>Invert and edit with signed alpha"]
     classDef source fill:#e9f4fa,stroke:#36789d,color:#132d40
     classDef control fill:#fff0e2,stroke:#bd6a35,color:#4b2914
-    class real,event,input,inversion source
-    class poles,lora,denoise,output control
+    class real,editing source
+    class poles,lora control
 ```
 
 The [paper](https://hal.science/hal-05888084v1) explains the construction and learning objective. The code also retains developmental variants and material from the wider thesis; use saved configurations, adapter provenance and waveform-version metadata when reproducing a specific experiment.
