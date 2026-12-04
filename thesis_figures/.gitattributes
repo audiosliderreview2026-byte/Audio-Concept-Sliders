@@ -1,0 +1,9 @@
+# Portable source files; frozen binaries retain their exact recorded hashes.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.tex text eol=lf
+*.pdf -text
+*.png -text
+*.gz -text

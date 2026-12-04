@@ -1,0 +1,474 @@
+[
+  {
+    "chapter": "chap2",
+    "figure_index": 1,
+    "label": "fig:sota_daw_arrangement",
+    "assets": [
+      "fig/ableton_arrangement_view.png"
+    ],
+    "sha256": "ac9ba22d844f441b229ba1419bf54cb2c32e560095c25081a3cb557278277452",
+    "status": "frozen_asset",
+    "note": "Third-party application screenshot; preserve attribution from thesis."
+  },
+  {
+    "chapter": "chap2",
+    "figure_index": 2,
+    "label": "fig:sota_source_filter",
+    "assets": [],
+    "status": "latex_source",
+    "source": "latex/chap2_figure_2.tex",
+    "note": "Original editable LaTeX source; compile with the thesis, not a Python plot."
+  },
+  {
+    "chapter": "chap2",
+    "figure_index": 3,
+    "label": "fig:sota_diffusion_process",
+    "assets": [
+      "fig/diffusion_process.pdf"
+    ],
+    "sha256": "bc06e5e78ee41f9d6784ab67ab1e4dd203a7315b3fa5b189d874db6013e3a67c",
+    "status": "python_schematic",
+    "source": "schematics/create_diffusion_spectrogram_figure.py"
+  },
+  {
+    "chapter": "chap2",
+    "figure_index": 4,
+    "label": "fig:sota_sampling_trajectories",
+    "assets": [
+      "fig/sampling_trajectories.pdf"
+    ],
+    "sha256": "191ebad5ac3fc2a07833baa460fafe320fcbb349e20359d51ceaa98db399db4f",
+    "status": "python_schematic",
+    "source": "schematics/create_sampling_trajectories.py"
+  },
+  {
+    "chapter": "chap2",
+    "figure_index": 5,
+    "label": "fig:sota_text_conditioning",
+    "assets": [
+      "fig/text_conditioning.pdf"
+    ],
+    "sha256": "22da1cb9646689cb8cf277cd3db219addff0c810be88102ac81694b961bddfc7",
+    "status": "python_schematic",
+    "source": "schematics/create_conditioning_figure.py"
+  },
+  {
+    "chapter": "chap2",
+    "figure_index": 6,
+    "label": "fig:sota_audioldm2_architecture",
+    "assets": [
+      "fig/audioldm2_architecture.pdf"
+    ],
+    "sha256": "a0c57cbfefb08e307d57dc5e7d6ae2efbcbca223b707c1b7ed0d30ac9c5885fc",
+    "status": "frozen_asset",
+    "note": "Figure reproduced from the AudioLDM 2 paper; preserve attribution and check redistribution terms."
+  },
+  {
+    "chapter": "chap2",
+    "figure_index": 7,
+    "label": "fig:audioldm2_inversion",
+    "assets": [
+      "fig/audioldm2_inversion.pdf"
+    ],
+    "sha256": "f3fc8500eab8cb7cc992060a5b894305623f3cda9affb5ca55c39bf34d51bfd7",
+    "status": "python_schematic",
+    "source": "schematics/create_inversion_figure_original_style.py"
+  },
+  {
+    "chapter": "chap2",
+    "figure_index": 8,
+    "label": "fig:sota_concept_slider_principle",
+    "assets": [
+      "fig/concept_slider_principle.pdf"
+    ],
+    "sha256": "14c5da9230f1c9c85118d7b27d1af72467625b1cb2b1dec8c934b301451419cb",
+    "status": "python_schematic",
+    "source": "schematics/create_concept_slider_schematic.py"
+  },
+  {
+    "chapter": "chap2",
+    "figure_index": 9,
+    "label": "fig:sota_concept_sliders_food",
+    "assets": [
+      "fig/food_cooking_sequence_original.png"
+    ],
+    "sha256": "b1cf68c56b9bcd5dac40dbff7977d2c81c43a07866167241a1ee9b4d63126d90",
+    "status": "frozen_asset",
+    "note": "AI-generated raster illustration; no deterministic Python drawing source."
+  },
+  {
+    "chapter": "chap3",
+    "figure_index": 1,
+    "label": "fig:generation_editing_data_pipelines",
+    "assets": [
+      "fig/generation_editing_data_pipelines.pdf"
+    ],
+    "sha256": "dfcbe9b1c0f7c2ddc3c36741f3c9b36c67a114e46f713a657abead228846dd4a",
+    "status": "python_schematic",
+    "source": "schematics/create_generation_editing_data_pipelines.py"
+  },
+  {
+    "chapter": "chap3",
+    "figure_index": 2,
+    "label": "fig:lora_low_rank_adaptation",
+    "assets": [
+      "fig/lora_low_rank_adaptation.png"
+    ],
+    "sha256": "f64efed516a8a292a6b0d3f821aa141f255700849e627c02b88d8378ed1e1cb5",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap3",
+    "figure_index": 3,
+    "label": "fig:continuous_semantic_editing_architecture",
+    "assets": [
+      "fig/pipeline.png"
+    ],
+    "sha256": "d013f76e3ca646803eda7cefd58a71cf795e19d0d3f6da2d15eaa4ece7f1bcee",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap3",
+    "figure_index": 4,
+    "label": "fig:valence_arousal_space",
+    "assets": [
+      "fig/VA_space.png"
+    ],
+    "sha256": "3c673fd4478d6f190ab752c8c0efeba3764adf05a591f2c0e2d951b985b85147",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap3",
+    "figure_index": 5,
+    "label": "fig:va_ellipse_selection",
+    "assets": [
+      "fig/VA_ellipses.pdf"
+    ],
+    "sha256": "f384bf41f8900b508d38189105ce0cbc605e703de4885f375bcead77d0f7a02b",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap3",
+    "figure_index": 6,
+    "label": "fig:clap_editing_selection",
+    "assets": [
+      "fig/Median_21_editing.pdf"
+    ],
+    "sha256": "441610768ffb87e39d238b93db2923e8fe797a90a04c5bbf7634beb8cf10ab13",
+    "status": "display_reproduction",
+    "source": "plot_heatmaps.py",
+    "note": "Rebuilds original displayed RGB cells and labels; numerical CLAP table unavailable."
+  },
+  {
+    "chapter": "chap3",
+    "figure_index": 7,
+    "label": "fig:clap_generation_selection",
+    "assets": [
+      "fig/Median_21_generation.pdf"
+    ],
+    "sha256": "b03ce5f7e5c82d9ceebd6ee9db79695c0c6533457a08f9da86cfed299d8dbe85",
+    "status": "display_reproduction",
+    "source": "plot_heatmaps.py",
+    "note": "Rebuilds original displayed RGB cells and labels; numerical CLAP table unavailable."
+  },
+  {
+    "chapter": "chap3",
+    "figure_index": 8,
+    "label": "fig:semantic_slider_construction",
+    "assets": [],
+    "status": "latex_source",
+    "source": "latex/chap3_figure_8.tex",
+    "note": "Original editable LaTeX source; compile with the thesis, not a Python plot."
+  },
+  {
+    "chapter": "chap4",
+    "figure_index": 1,
+    "label": "fig:eval_separate_edit_recombine",
+    "assets": [],
+    "status": "latex_source",
+    "source": "latex/chap4_figure_1.tex",
+    "note": "Original editable LaTeX source; compile with the thesis, not a Python plot."
+  },
+  {
+    "chapter": "chap4",
+    "figure_index": 2,
+    "label": "fig:slider_sampling_distribution",
+    "assets": [
+      "fig/slider_sampling_distribution.pdf"
+    ],
+    "sha256": "d7e6327e8eeb6a7b7711e7f971fbf656006aafa540bcde98dec32f9d84a8fb61",
+    "status": "python_schematic",
+    "source": "schematics/slider_sampling_distribution.py"
+  },
+  {
+    "chapter": "chap4",
+    "figure_index": 3,
+    "label": "fig:plausibility_representation_space",
+    "assets": [
+      "fig/representationspace.png"
+    ],
+    "sha256": "e7a78cc77d97cc3dfe1add1f47cc95bbb1aa3fad5bc7a3bb3bcd9cfdf9945524",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap4",
+    "figure_index": 4,
+    "label": "fig:eval_phase1_trial",
+    "assets": [
+      "fig/phase1_trial.png"
+    ],
+    "sha256": "9133a9aa24aaaba575a4875f9666085a77c4ec4b98f1953a7b07af30e64daf70",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap4",
+    "figure_index": 5,
+    "label": "fig:eval_phase2_trial",
+    "assets": [
+      "fig/phase2_trial.png"
+    ],
+    "sha256": "74b1ef441d4c5855a65cec3d8b15a0d5525ae33666f9ae406529781899520f61",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap4",
+    "figure_index": 6,
+    "label": "fig:loop_consistency",
+    "assets": [
+      "fig/identity_loop_alpha.png"
+    ],
+    "sha256": "b5a48631fd810d85b05e1ccfc55421720480a15860b5f932eab6cdf5ba6d3edc",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap4",
+    "figure_index": 7,
+    "label": "fig:eval_phase3_trial",
+    "assets": [
+      "fig/phase3_trial.png"
+    ],
+    "sha256": "83755f6d1ea997fd2b01dae848c537a77fff6920b08246a11d37bc99716b0d88",
+    "status": "frozen_asset",
+    "note": "Existing raster diagram or screenshot; original editable Python source not found."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 1,
+    "label": "fig:results_plausibility_objective",
+    "assets": [
+      "fig/plausibility_objective.pdf"
+    ],
+    "sha256": "56cb9df1a6dd087626be85cb25977ffb08b2b4d9de2d298b12b7fd1347a8599f",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 2,
+    "label": "fig:results_phase1",
+    "assets": [
+      "fig/phase1_naturalness_artefacts.pdf"
+    ],
+    "sha256": "429b9afc582e155182df4e93698ece94d2b602ae5b174e8e0d5df6549e02dc8c",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 3,
+    "label": "fig:results_metric_alignment",
+    "assets": [
+      "fig/objective_subjective_alignment_phase1.pdf"
+    ],
+    "sha256": "d22f55bc5de2bd0b4790d1501f696c8658abd88fd8c6a880ac9d489ca64f1cd0",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 4,
+    "label": "fig:results_emotion_contrast",
+    "assets": [
+      "fig/emotion_objective_contrast.pdf"
+    ],
+    "sha256": "71db5e9e29d4c1b335eb54c3dd6952d67329ab6de7b0ffc7e0d820a2a7de76f8",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 5,
+    "label": "fig:results_emotion_objective",
+    "assets": [
+      "fig/emotion_objective_directions.pdf"
+    ],
+    "sha256": "ec92ffdd447ad184fd9f31232e394c3318f103f6376453122233c1894b0ce5a5",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 6,
+    "label": "fig:results_phase2",
+    "assets": [
+      "fig/phase2_emotion.pdf"
+    ],
+    "sha256": "3f65b3a64d9fa48a87ddf81546b1014f39f5eafe5002b09237c784b9792dc7a1",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 7,
+    "label": "fig:results_turchet_grid",
+    "assets": [
+      "fig/phase2_turchet_grid.pdf"
+    ],
+    "sha256": "6ec530c66d35bd7e1bcdb5923e50444c7868a64774538fe41cd31f4e2ebc5a78",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 8,
+    "label": "fig:results_acoustic_features",
+    "assets": [
+      "fig/phase2_acoustic_features.pdf"
+    ],
+    "sha256": "a45b58acca07af30f9665414e63f2ebf4ee1701adf4b768abfd4d2c7067d100e",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 9,
+    "label": "fig:results_grid_residuals",
+    "assets": [
+      "fig/phase2_model_and_residuals.pdf"
+    ],
+    "sha256": "c1c0cb91496bb8917e3cca8d4b0c8bbef0e3ae00a5fbe0d59dc20b193c5f59cd",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 10,
+    "label": "fig:results_matched_residual",
+    "assets": [
+      "fig/phase2_matched_residual.pdf"
+    ],
+    "sha256": "324aa45313c9a93f34fe822e4f7e2b70b5ceec4966653d4f6b7ed687a8a6538e",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 11,
+    "label": "fig:results_metric_alignment_phase2",
+    "assets": [
+      "fig/objective_subjective_alignment_phase2.pdf"
+    ],
+    "sha256": "d1a8aac4fc52c80808b65da11ca8310a0c26e506aa7c5193beafbc56d403ac53",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 12,
+    "label": "fig:results_identity_objective",
+    "assets": [
+      "fig/identity_objective_provisional.pdf"
+    ],
+    "sha256": "526353b49e0cc78d630a8f20e15c301ab9079af5f8ac2421198f02e6a9d13d67",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 13,
+    "label": "fig:results_phase3",
+    "assets": [
+      "fig/phase3_preservation.pdf"
+    ],
+    "sha256": "570657cc40455b759d89e2b3cc3b452fbc5d2893333ea6886d280153f6c0d774",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap5",
+    "figure_index": 14,
+    "label": "fig:results_metric_alignment_phase3",
+    "assets": [
+      "fig/objective_subjective_alignment_phase3.pdf"
+    ],
+    "sha256": "bfdc6a14fe3b43cabb321b80bbb580ee4f99984a4f00591f2d4f3d38ed6937cc",
+    "status": "python_results",
+    "source": "analysis/",
+    "note": "Requires companion experiment repository and inputs. Frozen figure is exact submitted version; rerun may differ with cohort or library changes."
+  },
+  {
+    "chapter": "chap6",
+    "figure_index": 1,
+    "label": "fig:cka_models_compare",
+    "assets": [
+      "fig/Figure poster AES.pdf"
+    ],
+    "sha256": "7da8e3b6507b76ff1a6eb76ed46897b116792d4a4bf4dc3a0342c10941330c8d",
+    "status": "frozen_asset",
+    "note": "Chapter 6 plot; underlying numerical export and plotting source not found."
+  },
+  {
+    "chapter": "chap6",
+    "figure_index": 2,
+    "label": "fig:cka_training_objective",
+    "assets": [
+      "fig/cka asm my models.pdf"
+    ],
+    "sha256": "433ea6c1f8097c5790db9a7c2a12947b9bda2d793f69fcd4512bd74a3cd75b8e",
+    "status": "frozen_asset",
+    "note": "Chapter 6 plot; underlying numerical export and plotting source not found."
+  },
+  {
+    "chapter": "chap6",
+    "figure_index": 3,
+    "label": "fig:perception_vs_physics",
+    "assets": [
+      "fig/Perception vs physics.pdf"
+    ],
+    "sha256": "6111d55780f06d2203ddd2b3c8764e09bccbb1b9cf4a257da6f85b86285c2ac2",
+    "status": "frozen_asset",
+    "note": "Chapter 6 plot; underlying numerical export and plotting source not found."
+  },
+  {
+    "chapter": "chap6",
+    "figure_index": 4,
+    "label": "fig:action_object_disentanglement",
+    "assets": [
+      "fig/MIG FIG.pdf"
+    ],
+    "sha256": "8c36d52e9f3cc2a38e1b79b3c03f95c3b800f021ca2af6d47d2033ba0874913c",
+    "status": "frozen_asset",
+    "note": "Chapter 6 plot; underlying numerical export and plotting source not found."
+  }
+]

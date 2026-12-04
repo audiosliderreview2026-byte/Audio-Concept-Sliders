@@ -1,0 +1,10 @@
+{
+  "note": "Minimal plotting-only archive. Scores reused, no neural inference or waveform measurements run.",
+  "sha256": "c7547751cc12aed9de7f683485d4e7cccaeea3f04c4bb4f4633c0b437f625e12",
+  "main_trials": {
+    "phase1": 2574,
+    "phase2": 7600,
+    "phase3": 1800
+  },
+  "source_database_sha256": "524dfb89a583b5ec3634a7015ac7466c2ea0dd165183f03aaccd72219272b287"
+}

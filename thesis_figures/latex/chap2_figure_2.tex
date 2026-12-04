@@ -1,0 +1,36 @@
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        box/.style={draw, rounded corners, align=center,
+                    text width=29mm, minimum height=15mm,
+                    font=\small},
+        every path/.style={thick}
+    ]
+        \node[box] (source) at (0,0)
+            {Excitation\\$e(t)$};
+        \node[box] (filter) at (4.0,0)
+            {Resonant response\\$h(t)$};
+        \node[box] (sound) at (8.0,0)
+            {Synthesized sound\\$x_{\mathrm{syn}}(t)$};
+
+        \draw[->] (source) -- (filter);
+        \draw[->] (filter) -- (sound);
+
+        \node[align=center, font=\small] at (0,1.25)
+            {\textbf{Action}\\{\scriptsize e.g., striking or rubbing}};
+        \node[align=center, font=\small] at (4.0,1.25)
+            {\textbf{Object}\\{\scriptsize e.g., a wooden or metal plate}};
+
+        \node[align=center, font=\scriptsize] at (0,-1.05)
+            {Contact timing and force};
+        \node[align=center, font=\scriptsize] at (4.0,-1.05)
+            {Resonances and damping};
+    \end{tikzpicture}
+    \caption[Source--filter model of a contact sound]{A simplified source--filter model of a contact sound.
+    The action produces an excitation that drives the object's resonant
+    response. Under the linear, time-invariant approximation, their
+    convolution gives the synthesized signal. The separation provides
+    distinct controls for the action and object, while simplifying their
+    physical interaction.}
+    \label{fig:sota_source_filter}
+\end{figure}

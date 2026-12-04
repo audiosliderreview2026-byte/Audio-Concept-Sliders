@@ -11,6 +11,7 @@ This folder contains the evaluation code from the original Mac project, organize
 | Forward/reverse identity metrics | [`../training/audioldm2_slider/reverse_slider_edits.py`](../training/audioldm2_slider/reverse_slider_edits.py): plan, render and CLAP-score matched originals, forward edits and reverse edits; results plotted in the combined notebook |
 | Additional identity controls | [Inversion-only baseline](objective/eval_inversion_identity_baseline.py) and [perturbation-removal spectral loop](objective/eval_slider_identity_loop_optimized.py), distinct from the main study's CLAP metric |
 | Perceptual evaluation | [Three phase-analysis notebooks and trial construction](subjective/README.md) |
+| Thesis-wide figures | [Standalone package, 42-figure inventory and reproduction launcher](../thesis_figures/README.md) |
 | Publication figures | [Figure pipeline](figures/README.md), plus saved PDFs in [`../figures`](../figures) |
 | Generation versus editing | [Prompt-comparison code, tables and notebooks](prompt_comparison/README.md) |
 

@@ -1,0 +1,33 @@
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[
+        box/.style={
+            draw, rounded corners, align=center,
+            minimum height=9mm, text width=21mm,
+            font=\small
+        },
+        every path/.style={thick}
+    ]
+        \node[box] (input) at (0,0) {Original\\clip};
+        \node[box] (separate) at (2.7,0) {SAM Audio};
+        \node[box] (edit) at (5.4,1.2) {Footstep\\editor};
+        \node[box] (residual) at (5.4,-1.2) {Retained\\background};
+        \node[box] (mix) at (8.1,0) {Mixing};
+        \node[box] (output) at (10.8,0) {Edited clip\\with background};
+
+        \draw[->] (input.east) -- (separate.west);
+        \draw[->] (separate.north) |- node[
+            pos=0.75, above, font=\scriptsize
+        ] {Footsteps} (edit.west);
+        \draw[->] (separate.south) |- (residual.west);
+        \draw[->] (edit.east) -| (mix.north);
+        \draw[->] (residual.east) -| (mix.south);
+        \draw[->] (mix.east) -- (output.west);
+    \end{tikzpicture}
+    \caption[Source separation, footstep editing, and background reconstruction]{Separation, editing, and background reconstruction for the
+    YouTube clips. SAM Audio extracts the footsteps, which are transformed
+    by the semantic editor. The residual background follows a separate
+    path and is mixed with the edited footsteps. The isolated editor
+    output also provides a listening condition.}
+    \label{fig:eval_separate_edit_recombine}
+\end{figure}

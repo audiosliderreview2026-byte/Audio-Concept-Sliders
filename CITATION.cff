@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the accompanying preprint below."
+title: "Audio Concept Sliders"
+type: software
+authors:
+  - family-names: Bost
+    given-names: Etienne
+repository-code: "https://github.com/audiosliderreview2026-byte/Audio-Concept-Sliders"
+url: "https://audiosliderreview2026-byte.github.io/Audio-Concept-Sliders/demo/"
+preferred-citation:
+  type: unpublished
+  title: "Audio Concept Sliders: Fine-Grained Semantic Editing from Hybrid Real-Synthetic Examples"
+  authors:
+    - family-names: Bost
+      given-names: Etienne
+  year: 2026
+  month: 12
+  date-published: "2026-12-01"
+  url: "https://hal.science/hal-05888084v1"
+  notes: "Preprint. HAL identifier hal-05888084, version 1."

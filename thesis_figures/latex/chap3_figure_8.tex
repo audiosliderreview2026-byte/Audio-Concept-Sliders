@@ -1,0 +1,66 @@
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=0.65cm,
+        box/.style={
+            draw,
+            rounded corners,
+            align=center,
+            text width=0.72\linewidth,
+            minimum height=0.85cm,
+            inner sep=5pt
+        },
+        arrow/.style={
+            ->,
+            thick,
+            >=stealth
+        }
+    ]
+
+    \node[box] (concept) {
+        \textbf{Define the semantic dimension}\\
+        Select twenty footstep-compatible affective descriptions
+    };
+
+    \node[box, below=of concept] (source) {
+        \textbf{Retrieve recordings containing the target event}\\
+        Retrieve 300 salient footstep clips from AudioSet
+    };
+
+    \node[box, below=of source] (isolate) {
+        \textbf{Separate footsteps from the surrounding scene}\\
+        Use SAM Audio and retain 236 accepted extractions
+    };
+
+    \node[box, below=of isolate] (variants) {
+        \textbf{Construct candidate semantic variants}\\
+        Compare AudioLDM~2 generation and source-conditioned edits
+    };
+
+    \node[box, below=of variants] (evaluate) {
+        \textbf{Evaluate the semantic contrast}\\
+        Compare descriptors with CLAP and verify the chosen contrast
+    };
+
+    \node[box, below=of evaluate] (collections) {
+        \textbf{Construct the training distributions}\\
+        Retain tranquil/maniacal variants and apply acoustic cleaning
+    };
+
+    \node[box, below=of collections] (training) {
+        \textbf{Learn the reusable semantic control}\\
+        Train one rank-$16$ LoRA direction on the unpaired collections
+    };
+
+    \draw[arrow] (concept) -- (source);
+    \draw[arrow] (source) -- (isolate);
+    \draw[arrow] (isolate) -- (variants);
+    \draw[arrow] (variants) -- (evaluate);
+    \draw[arrow] (evaluate) -- (collections);
+    \draw[arrow] (collections) -- (training);
+
+    \end{tikzpicture}
+
+    \caption[From retrieved recordings to a trained emotional footstep slider]{From retrieved recordings to the emotional footstep slider. Retrieval finds relevant acoustic scenes; SAM Audio extracts the footsteps that will be transformed. Candidate prompt edits of these sources supply the semantic poles, followed by selection, perceptual verification, and acoustic cleaning. The resulting unpaired collections support learning one bipolar LoRA control. Source isolation can be omitted for already isolated inputs, although it is used for the mixed recordings in this construction.}
+    \label{fig:semantic_slider_construction}
+\end{figure}

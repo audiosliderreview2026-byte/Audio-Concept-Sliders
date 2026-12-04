@@ -1,0 +1,10 @@
+# Python 3.11 or 3.12 recommended. Neural models/GPU are not needed for plotting.
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.14,<2
+matplotlib>=3.9,<4
+seaborn>=0.13,<0.14
+nbformat>=5.10,<6
+ipywidgets>=8,<9
+ipython>=8,<10
+pypdf>=5,<7
